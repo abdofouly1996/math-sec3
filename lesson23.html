@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>حساب المساحات | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">حساب المساحات / <b>الدرس 23</b></div>
+</header>
+<main class="container">
+  <h1>حساب المساحات</h1>
+  <p class="lesson-meta">التكامل وتطبيقاته · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson23.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>ده أهم تطبيق هندسي للتكامل. التكامل المحدد بيديك مساحة <b>موقعة</b> (اللي فوق المحور موجبة واللي تحته سالبة)، لكن المساحة الهندسية دايمًا موجبة، وعشان كده بناخد القيمة المطلقة أو بنقسم الفترة.</p>
+
+<div class="law">
+  <div class="law-t">قوانين المساحة</div>
+  <ul>
+    <li>لو كانت <span class="m">د(س) ≥ 0</span> على <span class="m">[أ، ب]</span>: المساحة = <span class="m">∫<sub>أ</sub><sup>ب</sup> د(س) دس</span></li>
+    <li>لو كانت <span class="m">د(س) ≤ 0</span> على الفترة: المساحة = <span class="m">− ∫<sub>أ</sub><sup>ب</sup> د(س) دس</span></li>
+    <li>بشكل عام: المساحة = <span class="m">∫<sub>أ</sub><sup>ب</sup> |د(س)| دس</span> (نقسم عند نقاط تقاطع المنحنى مع محور س)</li>
+    <li>المساحة بين منحنيين: <span class="m">∫<sub>أ</sub><sup>ب</sup> (الأعلى − الأسفل) دس</span></li>
+  </ul>
+</div>
+
+<h3>مثال ١ — منطقة فوق المحور</h3>
+<p>أوجد المساحة المحصورة بين المنحنى <span class="m">ص = س<sup>2</sup></span> ومحور السينات من س = 0 إلى س = 2.</p>
+<div class="step">
+  <p>الدالة موجبة على الفترة (س<sup>2</sup> ≥ 0)، فالمساحة = التكامل مباشرة.</p>
+  <p><span class="m">∫<sub>0</sub><sup>2</sup> س<sup>2</sup> دس = [س<sup>3</sup>/3]<sub>0</sub><sup>2</sup> = 8/3 − 0 = 8/3</span></p>
+  <p>المساحة = <span class="m">8/3</span> وحدة مربعة ≈ 2.67</p>
+</div>
+
+<h3>مثال ٢ — بين منحنيين</h3>
+<p>أوجد المساحة المحصورة بين <span class="m">ص = س</span> و <span class="m">ص = س<sup>2</sup></span>.</p>
+<div class="step">
+  <p>نقاط التقاطع: <span class="m">س = س<sup>2</sup></span> ← <span class="m">س(1 − س) = 0</span> ← س = 0 أو س = 1.</p>
+  <p>على <span class="m">]0، 1[</span> الخط <span class="m">ص = س</span> أعلى من <span class="m">ص = س<sup>2</sup></span> (مثلًا عند س = 0.5: 0.5 &gt; 0.25).</p>
+  <p><span class="m">المساحة = ∫<sub>0</sub><sup>1</sup> (س − س<sup>2</sup>) دس = [س<sup>2</sup>/2 − س<sup>3</sup>/3]<sub>0</sub><sup>1</sup> = 1/2 − 1/3 = 1/6</span></p>
+</div>
+
+<h3>مثال ٣ — دالة مثلثية</h3>
+<p>أوجد المساحة تحت <span class="m">ص = جا س</span> من 0 إلى π.</p>
+<div class="step">
+  <p>جا س ≥ 0 على <span class="m">[0، π]</span>، فالمساحة = التكامل.</p>
+  <p><span class="m">∫<sub>0</sub><sup>π</sup> جا س دس = [−جتا س]<sub>0</sub><sup>π</sup> = (−جتا π) − (−جتا 0) = 1 + 1 = 2</span></p>
+</div>
+
+<h3>مثال ٤ — منطقة بتتقسم</h3>
+<p>أوجد المساحة بين <span class="m">ص = س<sup>2</sup></span> ومحور السينات من س = −1 إلى س = 2.</p>
+<div class="step">
+  <p>س<sup>2</sup> ≥ 0 على الفترة كلها (مفيش تغير إشارة)، فالتكامل مباشر.</p>
+  <p><span class="m">∫<sub>−1</sub><sup>2</sup> س<sup>2</sup> دس = [س<sup>3</sup>/3]<sub>−1</sub><sup>2</sup> = 8/3 − (−1/3) = 9/3 = 3</span></p>
+  <p>المساحة = 3 وحدات مربعة.</p>
+</div>
+
+<div class="warn">
+  <b>خد بالك:</b> لو المنحنى بيقطع محور السينات جوه الفترة، لازم تقسم التكامل عند نقطة التقاطع وتحسب كل جزء لوحده، وإلا الأجزاء الموجبة والسالبة هتلغي بعضها وتطلع مساحة غلط.
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>المساحة = تكامل القيمة المطلقة للدالة، مش التكامل الموقّع.</li>
+    <li>المساحة بين منحنيين = تكامل (الأعلى − الأسفل) بين نقطتي التقاطع.</li>
+    <li>حدد إشارة الدالة على الفترة قبل ما تحسب.</li>
+    <li>اكتب وحدة المساحة في الإجابة.</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات البحتة — التكامل وتطبيقاته: المساحات.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+  <p class="designer">تم التصميم بواسطة Abdulrahman El-Fouly</p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "المساحة تحت المنحنى ص = س² من س = 0 إلى س = 3 تساوي:", "o": ["9", "27", "3", "9/2"], "c": 0, "e": "∫₀³ س² دس = [س³/3]₀³ = 27/3 = 9.", "eq": "[س³/3]₀³ = 9"}, {"q": "المساحة المحصورة بين ص = س و ص = س² تساوي:", "o": ["1/6", "1/3", "1/2", "2/3"], "c": 0, "e": "نقاط التقاطع 0 و1، والخط أعلى: ∫₀¹ (س − س²) = 1/2 − 1/3 = 1/6.", "eq": "∫₀¹ (س − س²) = 1/6"}, {"q": "∫₀^π جا س دس يساوي:", "o": ["2", "0", "1", "−2"], "c": 0, "e": "الدالة الأصلية −جتا س: (−جتا π) − (−جتا 0) = 1 + 1 = 2.", "eq": "[−جتا س]₀^π = 2"}, {"q": "المساحة تحت المنحنى ص = س من س = 0 إلى س = 4 تساوي:", "o": ["8", "16", "4", "2"], "c": 0, "e": "∫₀⁴ س دس = [س²/2]₀⁴ = 16/2 = 8.", "eq": "[س²/2]₀⁴ = 8"}, {"q": "لو كانت الدالة سالبة على الفترة، المساحة بينها وبين محور السينات تساوي:", "o": ["سالب قيمة التكامل", "قيمة التكامل", "صفر", "مش معرّفة"], "c": 0, "e": "التكامل الموقّع بيطلع سالب، والمساحة الهندسية موجبة، فبناخد سالب التكامل.", "eq": "المساحة = −∫ د(س) دس"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
