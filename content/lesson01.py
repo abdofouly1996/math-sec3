@@ -14,7 +14,7 @@ LESSON = {
     <p>نظرية ذات الحدين بتديك قاعدة تكتب بيها المفكوك مباشرة لأي أُس صحيح موجب <span class="m">ن</span>، من غير ما تضرب القوس في نفسه <span class="m">ن</span> مرة.</p>
     <div class="law">
       <div class="law-t">نظرية ذات الحدين</div>
-      <div class="law-f">(أ + ب)<sup>ن</sup> = <span style="font-size:15px">Σ</span><sub>ر=0</sub><sup>ن</sup> (ن ق ر) أ<sup>ن−ر</sup> ب<sup>ر</sup></div>
+      <div class="law-f">(أ + ب)<sup>ن</sup> = أ<sup>ن</sup> + (ن ق 1) أ<sup>ن−1</sup> ب + (ن ق 2) أ<sup>ن−2</sup> ب² + … + ب<sup>ن</sup></div>
       <div class="law-n">يعني: أول حد أ<sup>ن</sup>، وآخر حد ب<sup>ن</sup>، والحدود اللي في النص معاملاتها توافيق، وأُسّ أ بينزل واحد واحد وأُسّ ب بيطلع واحد واحد.</div>
       <div class="law-s"><b>ن</b> أُس صحيح موجب · <b>ر</b> من 0 لـ ن · <b>ن ق ر</b> توفيق</div>
     </div>

@@ -113,12 +113,28 @@ def load_lessons():
     return lessons
 
 
+def audio_dur(n):
+    path = os.path.join(ROOT, "audio", "lesson%d.mp3" % n)
+    if not os.path.exists(path):
+        return None
+    try:
+        import subprocess
+        out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                              "-of", "default=nw=1:nk=1", path],
+                             capture_output=True, text=True, timeout=20).stdout.strip()
+        sec = int(round(float(out)))
+        return "%d:%02d" % (sec // 60, sec % 60)
+    except Exception:
+        return None
+
+
 def build_lesson(l):
     quiz = json.dumps(l["quiz"], ensure_ascii=False)
     page = HEAD.format(title=l["title"],
                        crumbs="%s / <b>الدرس %d</b>" % (l["crumb"], l["n"]))
     page += "  <h1>%s</h1>\n" % l["title"]
-    page += '  <p class="lesson-meta">%s · %d أسئلة · صوت %s</p>\n' % (l["unit_short"], len(l["quiz"]), l.get("dur", "≈5 دقايق"))
+    d = audio_dur(l["n"]) or "لسه بيتجهز"
+    page += '  <p class="lesson-meta">%s · %d أسئلة · صوت %s</p>\n' % (l["unit_short"], len(l["quiz"]), d)
     page += PLAYER.format(n=l["n"], body=l["body"])
     page += FOOT.format(ref=l["ref"], quiz=quiz)
     with open(os.path.join(OUT, "lesson%d.html" % l["n"]), "w", encoding="utf-8") as f:
