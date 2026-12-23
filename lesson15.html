@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>مشتقات الدوال الأسية واللوغاريتمية | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">التفاضل والتكامل / الوحدة الأولى / <b>الدرس 15</b></div>
+</header>
+<main class="container">
+  <h1>مشتقات الدوال الأسية واللوغاريتمية</h1>
+  <p class="lesson-meta">التفاضل والتكامل · الاشتقاق وتطبيقاته · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson15.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+    <h2><span class="n">1</span> الدالة الأسية الطبيعية</h2>
+    <p>الدالة <span class="m">هـ<sup>س</sup></span> هي أجمل دالة في التفاضل، لأن مشتقتها هي نفسها:</p>
+    <div class="law">
+      <div class="law-t">مشتقة الأس الطبيعي</div>
+      <div class="law-f">(هـ<sup>س</sup>)′ = هـ<sup>س</sup></div>
+      <div class="law-n">معدل تغير الدالة عند أي نقطة بيساوي قيمتها عند النقطة دي. وده اللي بيخليها أساس النمو والتضاعف في التطبيقات.</div>
+    </div>
+    <p>ولو الأس فيه دالة، بنستخدم قاعدة السلسلة:</p>
+    <div class="law">
+      <div class="law-f">(هـ<sup>د(س)</sup>)′ = هـ<sup>د(س)</sup> × د′(س)</div>
+      <div class="law-n">الدالة زي ما هي، مضروبة في مشتقة الأس.</div>
+    </div>
+    <div class="warn"><b>أشهر غلطة:</b> تنسى تضرب في مشتقة الأس. يعني تكتب مشتقة <span class="m">هـ^(3س)</span> هي <span class="m">هـ^(3س)</span> وخلاص، والصح <span class="m">3هـ^(3س)</span>.</div>
+
+    <h2><span class="n">2</span> الدالة الأسية بأي أساس</h2>
+    <div class="law">
+      <div class="law-t">مشتقة أ<sup>س</sup></div>
+      <div class="law-f">(أ<sup>س</sup>)′ = أ<sup>س</sup> × لو أ</div>
+      <div class="law-n">لو الأساس هـ، فـ لو هـ = 1، والقانون بيرجع للحالة الأولى. أما أي أساس تاني، بيطلع معامل ثابت هو لو الأساس.</div>
+      <div class="law-s"><b>أ &gt; 0</b> و <b>أ ≠ 1</b></div>
+    </div>
+
+    <h2><span class="n">3</span> اللوغاريتم الطبيعي</h2>
+    <p>في الكتاب، الرمز <span class="m">لو</span> معناه <b>اللوغاريتم الطبيعي</b>، يعني اللوغاريتم اللي أساسه <span class="m">هـ</span>، ومش اللوغاريتم العشري. وده مهم جدًا في المشتقات:</p>
+    <div class="law">
+      <div class="law-t">مشتقة اللوغاريتم الطبيعي</div>
+      <div class="law-f">(لو س)′ = 1 / س</div>
+      <div class="law-n">وبقاعدة السلسلة: مشتقة لو د(س) = د′(س) / د(س).</div>
+      <div class="law-s"><b>س &gt; 0</b> · <b>لو هـ = 1</b> · <b>لو 1 = 0</b></div>
+    </div>
+    <div class="tip"><b>خواص اللوغاريتم اللي بتحتاجها:</b> <span class="m">لو(أ ب) = لو أ + لو ب</span> · <span class="m">لو(أ/ب) = لو أ − لو ب</span> · <span class="m">لو(أⁿ) = ن لو أ</span> · <span class="m">لو هـ = 1</span> · <span class="m">لو 1 = 0</span>.</div>
+
+    <h2><span class="n">4</span> أمثلة محلولة</h2>
+    <div class="example">
+      <div class="t">مثال 1: أوجد مشتقة ص = هـ^(3س)</div>
+      <div class="steps">
+        <span class="m">ص′ = هـ^(3س) × 3 = 3هـ^(3س)</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 2: أوجد مشتقة ص = س² هـ^س</div>
+      <div class="steps">
+        بقاعدة الضرب: <span class="m">(2س)(هـ^س) + (س²)(هـ^س)</span><br>
+        <span class="m">= هـ^س (2س + س²)</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 3: أوجد مشتقة ص = لو(س² + 1)</div>
+      <div class="steps">
+        <span class="m">ص′ = (2س) / (س² + 1)</span><br>
+        <b>ملاحظة:</b> البسط هو مشتقة اللي جوه اللوغاريتم
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 4: أوجد مشتقة ص = 2^س</div>
+      <div class="steps">
+        <span class="m">ص′ = 2^س × لو 2</span><br>
+        <b>ملاحظة:</b> لو الأساس 2، المعامل هو لو 2 (باللوغاريتم الطبيعي)
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 5: أوجد مشتقة ص = لو(جا س)</div>
+      <div class="steps">
+        <span class="m">ص′ = (جتا س) / (جا س) = ظتا س</span>
+      </div>
+    </div>
+
+    <h2><span class="n">5</span> جرّب بنفسك</h2>
+    <div class="try">
+      <b>1)</b> أوجد مشتقة <span class="m">هـ^(5س)</span>. &nbsp; <b>الإجابة:</b> <span class="m">5هـ^(5س)</span><br>
+      <b>2)</b> أوجد مشتقة <span class="m">لو(3س + 1)</span>. &nbsp; <b>الإجابة:</b> <span class="m">3/(3س + 1)</span><br>
+      <b>3)</b> أوجد مشتقة <span class="m">س هـ^س</span>. &nbsp; <b>الإجابة:</b> <span class="m">هـ^س(1 + س)</span>
+    </div>
+
+    <h2><span class="n">6</span> خلاصة الدرس</h2>
+    <div class="summary">
+      <b>خلاصة في 4 سطور</b>
+      <ul>
+        <li><span class="m">(هـ^س)′ = هـ^س</span>، ولو الأس دالة: <span class="m">هـ^د × د′</span>.</li>
+        <li><span class="m">(أ^س)′ = أ^س × لو أ</span>.</li>
+        <li><span class="m">(لو س)′ = 1/س</span>، ولو جواه دالة: <span class="m">د′/د</span>.</li>
+        <li>الرمز <span class="m">لو</span> في الكتاب معناه اللوغاريتم الطبيعي (أساسه هـ).</li>
+      </ul>
+    </div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — التفاضل والتكامل، الوحدة الأولى (الاشتقاق وتطبيقاته)، الدرس ١-٣.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "مشتقة هـ^(5س) هي:", "o": ["5هـ^(5س)", "هـ^(5س)", "5س هـ^(5س)", "هـ^(5)"], "c": 0, "e": "بقاعدة السلسلة: الدالة زي ما هي × مشتقة الأس (5) = 5هـ^(5س).", "eq": "هـ^(5س) × 5"}, {"q": "مشتقة لو س هي:", "o": ["1/س", "لو س", "س", "1/(س لو 10)"], "c": 0, "e": "الرمز لو في الكتاب معناه اللوغاريتم الطبيعي (أساسه هـ)، ومشتقتها 1/س.", "eq": "(لو س)′ = 1/س"}, {"q": "مشتقة لو(3س + 1) هي:", "o": ["3/(3س + 1)", "1/(3س + 1)", "3 لو(3س+1)", "1/3س"], "c": 0, "e": "د′/د = 3/(3س+1). البسط مشتقة اللي جوه، والمقام اللي جوه زي ما هو.", "eq": "3/(3س+1)"}, {"q": "مشتقة 2^س هي:", "o": ["2^س لو 2", "2^س", "س 2^(س−1)", "2^س / لو 2"], "c": 0, "e": "(أ^س)′ = أ^س × لو أ. مع أ = 2 يبقى 2^س لو 2.", "eq": "2^س لو 2"}, {"q": "مشتقة س هـ^س هي:", "o": ["هـ^س(1 + س)", "هـ^س", "س هـ^س", "هـ^س(س)"], "c": 0, "e": "بقاعدة الضرب: (1)(هـ^س) + (س)(هـ^س) = هـ^س(1 + س).", "eq": "هـ^س + س هـ^س"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
