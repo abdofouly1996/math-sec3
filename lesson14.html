@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>المشتقات العليا للدالة | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">التفاضل والتكامل / الوحدة الأولى / <b>الدرس 14</b></div>
+</header>
+<main class="container">
+  <h1>المشتقات العليا للدالة</h1>
+  <p class="lesson-meta">التفاضل والتكامل · الاشتقاق وتطبيقاته · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson14.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+    <h2><span class="n">1</span> يعني إيه مشتقة عليا؟</h2>
+    <p>المشتقة الأولى <span class="m">ص′</span> بتقيس معدل تغير ص بالنسبة لس. لو اشتققتها تاني، بتطلع <b>المشتقة الثانية</b> <span class="m">ص″</span>، وهي بتقيس معدل تغير المشتقة الأولى، وبنسميها كمان معدل تغير المعدل. ولو اشتققتها تالتة، بتطلع المشتقة التالتة <span class="m">ص‴</span>.</p>
+    <div class="law">
+      <div class="law-t">الترميز</div>
+      <div class="law-f">ص″ = د²ص / دس² · ص‴ = د³ص / دس³</div>
+      <div class="law-n">نفس العملية مكررة: ص″ هي مشتقة ص′، وص‴ هي مشتقة ص″. مفيش قاعدة جديدة، بس تكرار.</div>
+    </div>
+
+    <h2><span class="n">2</span> المشتقات العليا للدوال العادية</h2>
+    <p>بنشتق مرة ورا مرة. خد مثال <span class="m">ص = س⁴</span>:</p>
+    <div class="example">
+      <div class="steps">
+        <span class="m">ص′ = 4س³</span><br>
+        <span class="m">ص″ = 12س²</span><br>
+        <span class="m">ص‴ = 24س</span><br>
+        <span class="m">ص⁗ = 24</span> (وبعد كده بتبقى صفر)
+      </div>
+    </div>
+    <div class="tip"><b>ملاحظة بتوفر وقت:</b> لو الدالة كثيرة حدود من درجة ن، المشتقة اللي بعدها بتبقى صفر. فمش محتاج تفضل تشتق لحد ما توصل للصفر وتتأكد إنها صفر فعلًا.</div>
+
+    <h2><span class="n">3</span> المشتقة الثانية ضمنيًا</h2>
+    <p>بنشتق المعادلة مرة (زي الدرس اللي فات) نطلع <span class="m">ص′</span>، وبعدين نشتق تاني مع مراعاة إن <span class="m">ص′</span> نفسها فيها ص، فبتتضرب في ص′ كمان مرة.</p>
+    <div class="example">
+      <div class="t">مثال: أوجد ص″ من س² + ص² = 25</div>
+      <div class="steps">
+        من الدرس اللي فات: <span class="m">ص′ = −س/ص</span><br>
+        نشتق مرة تانية بقاعدة القسمة: <span class="m">ص″ = −[ (1)(ص) − (س)(ص′) ] / ص²</span><br>
+        نعوّض بـ <span class="m">ص′ = −س/ص</span>: <span class="m">ص″ = −[ ص + س²/ص ] / ص²</span><br>
+        <span class="m">= −(ص² + س²) / ص³ = −25 / ص³</span><br>
+        <b>الناتج:</b> <span class="m">ص″ = −25/ص³</span>
+      </div>
+    </div>
+
+    <h2><span class="n">4</span> المشتقة الثانية بارامتريًا</h2>
+    <div class="law">
+      <div class="law-t">القانون</div>
+      <div class="law-f">د²ص/دس² = [ د/دت (دص/دس) ] ÷ (دس/دت)</div>
+      <div class="law-n">بنشتق المشتقة الأولى بالنسبة لـ ت، وبعدين نقسم على دس/دت. مش بنشتقها بالنسبة لس مباشرة.</div>
+    </div>
+    <div class="example">
+      <div class="t">مثال: إذا كان س = ت² و ص = ت³، أوجد د²ص/دس²</div>
+      <div class="steps">
+        <span class="m">دص/دس = 3ت/2</span> (من الدرس اللي فات)<br>
+        نشتقها بالنسبة لـ ت: <span class="m">3/2</span><br>
+        نقسم على <span class="m">دس/دت = 2ت</span><br>
+        <span class="m">د²ص/دس² = (3/2) ÷ (2ت) = 3 / (4ت)</span>
+      </div>
+    </div>
+
+    <h2><span class="n">5</span> جرّب بنفسك</h2>
+    <div class="try">
+      <b>1)</b> أوجد ص″ إذا كان <span class="m">ص = س⁵</span>. &nbsp; <b>الإجابة:</b> <span class="m">20س³</span><br>
+      <b>2)</b> أوجد ص″ إذا كان <span class="m">ص = جا س</span>. &nbsp; <b>الإجابة:</b> <span class="m">− جا س</span><br>
+      <b>3)</b> أوجد المشتقة التالتة لـ <span class="m">س⁵</span>. &nbsp; <b>الإجابة:</b> <span class="m">60س²</span>
+    </div>
+
+    <h2><span class="n">6</span> خلاصة الدرس</h2>
+    <div class="summary">
+      <b>خلاصة في 4 سطور</b>
+      <ul>
+        <li>ص″ هي مشتقة ص′، وص‴ هي مشتقة ص″، ومفيش قاعدة جديدة.</li>
+        <li>في الضمني: اشتق ص′ تاني، وعوّض بقيمة ص′ اللي طلعتها.</li>
+        <li>في البارامتري: <span class="m">د²ص/دس² = [د/دت(دص/دس)] ÷ (دس/دت)</span>.</li>
+        <li>كثيرة الحدود من درجة ن، مشتقتها النونية بتبقى عدد ثابت، واللي بعدها صفر.</li>
+      </ul>
+    </div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — التفاضل والتكامل، الوحدة الأولى (الاشتقاق وتطبيقاته)، الدرس ١-٢.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "إذا كان ص = س⁴ فإن ص″ يساوي:", "o": ["12س²", "4س³", "24س", "12س"], "c": 0, "e": "ص′ = 4س³، وبالاشتقاق مرة تانية: ص″ = 12س².", "eq": "12س²"}, {"q": "إذا كان ص = جا س فإن ص″ يساوي:", "o": ["− جا س", "جا س", "جتا س", "− جتا س"], "c": 0, "e": "ص′ = جتا س، وص″ = − جا س. الإشارة بتتقلب في المشتقة التانية.", "eq": "ص″ = −جا س"}, {"q": "المشتقة التالتة للدالة س⁵ تساوي:", "o": ["60س²", "20س³", "5س⁴", "120س"], "c": 0, "e": "ص′ = 5س⁴، ص″ = 20س³، ص‴ = 60س².", "eq": "5×4×3 س² = 60س²"}, {"q": "إذا كان س = ت² و ص = ت³ فإن د²ص/دس² يساوي:", "o": ["3/(4ت)", "3ت/2", "3/2", "6ت"], "c": 0, "e": "دص/دس = 3ت/2، ومشتقتها بالنسبة لت = 3/2، ونقسم على دس/دت = 2ت، فيطلع 3/(4ت).", "eq": "(3/2) ÷ (2ت)"}, {"q": "من المعادلة س² + ص² = 25، المشتقة الثانية ص″ تساوي:", "o": ["−25/ص³", "−س/ص", "−1/ص", "25/ص³"], "c": 0, "e": "ص′ = −س/ص، وباشتقاقها تاني والتعويض: ص″ = −(س²+ص²)/ص³ = −25/ص³.", "eq": "ص″ = −25/ص³"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
