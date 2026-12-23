@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>الدفع | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">الدفع / <b>الدرس 33</b></div>
+</header>
+<main class="container">
+  <h1>الدفع</h1>
+  <p class="lesson-meta">ديناميكا · تطبيقات نيوتن · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson33.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>الدفع هو الأثر التراكمي للقوة على مدى زمن. ومنه نقدر نحسب التغير في سرعة جسم من غير ما نعرف تفاصيل القوة لحظة بلحظة.</p>
+
+<div class="law">
+  <div class="law-t">قانون الدفع</div>
+  <p class="law-f"><span class="m">الدفع = ق × ن = ك ع<sub>2</sub> − ك ع<sub>1</sub></span></p>
+  <ul>
+    <li>الدفع = حاصل ضرب القوة في زمن تأثيرها، ووحدته <b>نيوتن.ثانية</b>.</li>
+    <li>كمية الحركة = <span class="m">ك ع̇</span>، ووحدتها كجم.م/ث (وهي نفس وحدة الدفع).</li>
+    <li>لو القوة ثابتة، الدفع = ق × ن. ولو متغيرة، الدفع = مساحة تحت منحنى القوة-الزمن (أو التكامل).</li>
+  </ul>
+</div>
+
+<h3>مثال ١</h3>
+<p>قوة 20 نيوتن أثرت لمدة 3 ثوان على جسم كتلته 4 كجم كان ساكنًا. أوجد الدفع والسرعة النهائية.</p>
+<div class="step">
+  <p><span class="m">الدفع = 20 × 3 = 60</span> نيوتن.ثانية</p>
+  <p><span class="m">60 = 4(ع̇ − 0)</span> ← <span class="m">ع̇ = 15</span> م/ث</p>
+</div>
+
+<h3>مثال ٢ — الارتداد</h3>
+<p>كرة كتلتها 0.5 كجم تتحرك بسرعة 10 م/ث فاصطدمت بحائط وارتدت بنفس السرعة في الاتجاه المضاد. أوجد الدفع.</p>
+<div class="step">
+  <p>نأخذ اتجاه الحركة الأولي موجب: <span class="m">ع<sub>1</sub> = +10</span>، و <span class="m">ع<sub>2</sub> = −10</span>.</p>
+  <p><span class="m">الدفع = 0.5(−10) − 0.5(10) = −5 − 5 = −10</span> نيوتن.ثانية</p>
+  <p>الإشارة سالبة، يعني الدفع في اتجاه مضاد للحركة الأصلية، ومقداره 10 نيوتن.ثانية.</p>
+</div>
+
+<h3>مثال ٣ — الإيقاف</h3>
+<p>جسم كتلته 2 كجم يتحرك بسرعة 5 م/ث، وأثرت عليه قوة أوقفته في 4 ثوان. أوجد الدفع والقوة.</p>
+<div class="step">
+  <p><span class="m">الدفع = 2(0 − 5) = −10</span> نيوتن.ثانية</p>
+  <p><span class="m">ق × 4 = −10</span> ← <span class="m">ق = −2.5</span> نيوتن، يعني قوة مقدارها 2.5 نيوتن مضادة للحركة.</p>
+</div>
+
+<div class="warn">
+  <b>خد بالك:</b> السرعة كمية متجهة، ففي الارتداد الإشارة بتتقلب، والتغير في كمية الحركة بيساوي مجموع المقدارين مش الفرق. ودي أشهر غلطة في مسائل التصادم.
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>الدفع = ق × ن = التغير في كمية الحركة.</li>
+    <li>وحدة الدفع نيوتن.ثانية، ووحدة كمية الحركة كجم.م/ث.</li>
+    <li>في الارتداد غيّر إشارة السرعة، والتغير = مجموع المقدارين.</li>
+    <li>لو القوة متغيرة، الدفع = مساحة منحنى القوة-الزمن.</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات التطبيقية — الديناميكا: الدفع.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+  <p class="designer">تم التصميم بواسطة Abdulrahman El-Fouly</p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "قوة 20 نيوتن أثرت 3 ثوان على جسم ساكن كتلته 4 كجم. الدفع:", "o": ["60 نيوتن.ثانية", "20 نيوتن.ثانية", "80 نيوتن.ثانية", "6.7 نيوتن.ثانية"], "c": 0, "e": "الدفع = ق × ن = 20 × 3 = 60 نيوتن.ثانية.", "eq": "الدفع = ق ن"}, {"q": "في السؤال السابق، السرعة النهائية للجسم:", "o": ["15 م/ث", "60 م/ث", "5 م/ث", "240 م/ث"], "c": 0, "e": "60 = 4(ع̇ − 0) ← ع̇ = 15 م/ث.", "eq": "الدفع = ك Δع̇"}, {"q": "كرة 0.5 كجم بسرعة 10 م/ث ارتدت بنفس السرعة في الاتجاه المضاد. الدفع:", "o": ["−10 نيوتن.ثانية", "صفر", "−5 نيوتن.ثانية", "+10 نيوتن.ثانية"], "c": 0, "e": "التغير = 0.5(−10) − 0.5(10) = −10 نيوتن.ثانية، ومقداره 10.", "eq": "الدفع = ك(ع₂ − ع₁)"}, {"q": "جسم 2 كجم سرعته 5 م/ث أوقفته قوة في 4 ثوان. مقدار القوة:", "o": ["2.5 نيوتن", "10 نيوتن", "5 نيوتن", "20 نيوتن"], "c": 0, "e": "الدفع = 2(0−5) = −10، وق = −10/4 = −2.5، يعني مقدارها 2.5 نيوتن.", "eq": "ق = الدفع ÷ ن"}, {"q": "وحدة الدفع هي:", "o": ["نيوتن.ثانية", "نيوتن", "كجم.م/ث²", "جول"], "c": 0, "e": "الدفع = قوة × زمن، فوحدته نيوتن.ثانية، وهي نفس وحدة كمية الحركة (كجم.م/ث).", "eq": "ق × ن"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>

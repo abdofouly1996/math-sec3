@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>تفاضل وتكامل الدوال المتجهة | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">تفاضل وتكامل الدوال المتجهة / <b>الدرس 30</b></div>
+</header>
+<main class="container">
+  <h1>تفاضل وتكامل الدوال المتجهة</h1>
+  <p class="lesson-meta">ديناميكا · الحركة في خط مستقيم · 5 أسئلة · صوت 3:53</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson30.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>أول درس في الديناميكا. هنا الحركة بتتوصف بمتجهات: متجه الإزاحة <span class="m">ع</span>، ومتجه السرعة <span class="m">ع̇</span>، ومتجه العجلة <span class="m">ع̈</span>، وكلهم دوال في الزمن ن. والعلاقة بينهم هي التفاضل والتكامل بالظبط.</p>
+
+<div class="law">
+  <div class="law-t">العلاقات الأساسية</div>
+  <ul>
+    <li><b>السرعة:</b> <span class="m">ع̇ = د ع / د ن</span> (مشتقة متجه الإزاحة بالنسبة للزمن).</li>
+    <li><b>العجلة:</b> <span class="m">ع̈ = د ع̇ / د ن = د<sup>2</sup> ع / د ن<sup>2</sup></span>.</li>
+    <li>وبالعكس: <span class="m">ع̇ = ∫ ع̈ د ن + ث<sub>1</sub></span>، و <span class="m">ع = ∫ ع̇ د ن + ث<sub>2</sub></span>.</li>
+    <li>الثابتان <span class="m">ث<sub>1</sub></span> و <span class="m">ث<sub>2</sub></span> بيتحددوا من <b>الشروط الابتدائية</b> (السرعة والإزاحة عند ن = 0).</li>
+  </ul>
+</div>
+
+<div class="law">
+  <div class="law-t">العجلة المنتظمة</div>
+  <p>لو العجلة ثابتة (متجه ثابت):</p>
+  <ul>
+    <li><span class="m">ع̇ = ع̇<sub>0</sub> + ج ن</span></li>
+    <li><span class="m">ع = ع<sub>0</sub> + ع̇<sub>0</sub> ن + ½ ج ن<sup>2</sup></span></li>
+    <li><span class="m">|ع̇|<sup>2</sup> = |ع̇<sub>0</sub>|<sup>2</sup> + 2 ج · ف</span> (في حالة الخط المستقيم)</li>
+  </ul>
+</div>
+
+<h3>مثال ١ — من الإزاحة للسرعة والعجلة</h3>
+<p>متجه إزاحة جسم: <span class="m">ع = (ن<sup>2</sup>، 3ن)</span>. أوجد السرعة والعجلة عند ن = 2.</p>
+<div class="step">
+  <p><span class="m">ع̇ = (2ن، 3)</span> ← عند ن = 2: <span class="m">ع̇ = (4، 3)</span>، ومقدارها <span class="m">5</span> وحدة/ث.</p>
+  <p><span class="m">ع̈ = (2، 0)</span>، ومقدارها 2 وحدة/ث<sup>2</sup> في اتجاه محور س.</p>
+</div>
+
+<h3>مثال ٢ — من العجلة للسرعة</h3>
+<p>جسم عجلته <span class="m">ج = (2، −6)</span>، وسرعته الابتدائية <span class="m">(3، 4)</span>. أوجد متجه السرعة عند أي زمن.</p>
+<div class="step">
+  <p><span class="m">ع̇ = ∫ ج د ن = (2ن + ث<sub>1</sub>، −6ن + ث<sub>2</sub>)</span></p>
+  <p>عند ن = 0: <span class="m">ع̇ = (3، 4)</span> ← <span class="m">ث<sub>1</sub> = 3</span> و <span class="m">ث<sub>2</sub> = 4</span>.</p>
+  <p>إذن <span class="m">ع̇ = (2ن + 3، −6ن + 4)</span>.</p>
+</div>
+
+<h3>مثال ٣ — عجلة منتظمة</h3>
+<p>جسم يتحرك بسرعة ابتدائية 10 م/ث وعجلة منتظمة 2 م/ث<sup>2</sup> في نفس الاتجاه. أوجد سرعته بعد 5 ثوان، والمسافة المقطوعة.</p>
+<div class="step">
+  <p><span class="m">ع̇ = 10 + 2(5) = 20</span> م/ث</p>
+  <p><span class="m">ف = 10(5) + ½(2)(25) = 50 + 25 = 75</span> متر</p>
+</div>
+
+<div class="warn">
+  <b>خد بالك:</b> السرعة كمية متجهة، فمقدارها مش كفاية. ولو العجلة في اتجاه مضاد للسرعة، الجسم بيتباطأ. والثابت في التكامل مش اختياري، من غيره الإجابة ناقصة.
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>ع̇ = د ع/د ن، و ع̈ = د ع̇/د ن.</li>
+    <li>التكامل بيرجع من العجلة للسرعة، ومن السرعة للإزاحة.</li>
+    <li>الثوابت من الشروط الابتدائية عند ن = 0.</li>
+    <li>في العجلة المنتظمة: ع̇ = ع̇₀ + ج ن، و ف = ع̇₀ ن + ½ ج ن².</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات التطبيقية — الديناميكا: تفاضل وتكامل الدوال المتجهة.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+  <p class="designer">تم التصميم بواسطة Abdulrahman El-Fouly</p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "متجه إزاحة جسم ع = (ن²، 3ن). متجه السرعة:", "o": ["(2ن، 3)", "(ن³/3، 3ن²/2)", "(2، 0)", "(ن²، 3)"], "c": 0, "e": "السرعة = مشتقة الإزاحة بالنسبة للزمن: ع̇ = (2ن، 3).", "eq": "ع̇ = د ع/د ن"}, {"q": "في السؤال السابق، مقدار السرعة عند ن = 2:", "o": ["5", "7", "4", "3"], "c": 0, "e": "ع̇ عند ن=2 = (4، 3)، ومقدارها جذر(16+9) = 5.", "eq": "|ع̇| = جذر(4² + 3²)"}, {"q": "جسم عجلته (2، −6) وسرعته الابتدائية (3، 4). متجه السرعة عند الزمن ن:", "o": ["(2ن + 3، −6ن + 4)", "(2ن، −6ن)", "(3ن، 4ن)", "(2 + 3ن، −6 + 4ن)"], "c": 0, "e": "بتكامل العجلة: (2ن + ث₁، −6ن + ث₂)، ومن الشرط الابتدائي ث₁=3 وث₂=4.", "eq": "ع̇ = ∫ ج د ن"}, {"q": "جسم بسرعة ابتدائية 10 م/ث وعجلة منتظمة 2 م/ث². سرعته بعد 5 ثوان:", "o": ["20 م/ث", "10 م/ث", "25 م/ث", "15 م/ث"], "c": 0, "e": "ع̇ = ع̇₀ + ج ن = 10 + 2(5) = 20 م/ث.", "eq": "ع̇ = ع̇₀ + ج ن"}, {"q": "في نفس المثال، المسافة المقطوعة بعد 5 ثوان:", "o": ["75 متر", "50 متر", "25 متر", "100 متر"], "c": 0, "e": "ف = ع̇₀ ن + ½ ج ن² = 10(5) + ½(2)(25) = 50 + 25 = 75 متر.", "eq": "ف = ع̇₀ ن + ½ ج ن²"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>

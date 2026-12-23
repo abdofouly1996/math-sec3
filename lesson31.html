@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>حركة الأجسام متغيرة الكتلة أو العجلة | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">حركة الأجسام متغيرة الكتلة أو العجلة / <b>الدرس 31</b></div>
+</header>
+<main class="container">
+  <h1>حركة الأجسام متغيرة الكتلة أو العجلة</h1>
+  <p class="lesson-meta">ديناميكا · تطبيقات نيوتن · 5 أسئلة · صوت 3:13</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson31.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>القوانين العادية بتفترض إن الكتلة والعجلة ثابتين. هنا الحالتين بيتغيروا: العجلة دالة في الزمن، أو الكتلة نفسها بتزيد/بتقل (صاروخ بيحرق وقود، عربة بتمتلي رمل).</p>
+
+<div class="law">
+  <div class="law-t">١) عجلة متغيرة</div>
+  <p>لو العجلة معطاة كدالة في الزمن <span class="m">ج(ن)</span>:</p>
+  <p class="law-f"><span class="m">ع̇ = ∫ ج د ن + ث<sub>1</sub> ، ع = ∫ ع̇ د ن + ث<sub>2</sub></span></p>
+  <p>والثابتان من السرعة الابتدائية والإزاحة الابتدائية.</p>
+</div>
+
+<div class="law">
+  <div class="law-t">٢) كتلة متغيرة</div>
+  <p>قانون نيوتن التاني بصيغة معدل تغير كمية الحركة:</p>
+  <p class="law-f"><span class="m">ق = د(ك ع̇)/د ن = ك ج + ع̇ (دك/د ن)</span></p>
+  <ul>
+    <li>لو الكتلة ثابتة: <span class="m">دك/دن = 0</span> ← <span class="m">ق = ك ج</span> (القانون المعروف).</li>
+    <li>لو السرعة ثابتة والكتلة بتتغير: <span class="m">ج = 0</span> ← <span class="m">ق = ع̇ (دك/دن)</span>.</li>
+  </ul>
+</div>
+
+<h3>مثال ١ — عجلة متغيرة</h3>
+<p>جسم عجلته <span class="m">ج = (6ن − 4)</span> م/ث<sup>2</sup>، وسرعته الابتدائية 3 م/ث. أوجد سرعته عند ن = 2.</p>
+<div class="step">
+  <p><span class="m">ع̇ = ∫ (6ن − 4) د ن = 3ن<sup>2</sup> − 4ن + ث</span></p>
+  <p>عند ن = 0: <span class="m">3 = ث</span> ← <span class="m">ع̇ = 3ن<sup>2</sup> − 4ن + 3</span></p>
+  <p>عند ن = 2: <span class="m">ع̇ = 12 − 8 + 3 = 7</span> م/ث</p>
+</div>
+
+<h3>مثال ٢ — كتلة متغيرة بسرعة ثابتة</h3>
+<p>عربة كتلتها <span class="m">ك = (2 + ن)</span> كجم بتتحرك بسرعة ثابتة 5 م/ث. أوجد القوة المؤثرة.</p>
+<div class="step">
+  <p><span class="m">دك/دن = 1</span> كجم/ث، و <span class="m">ج = 0</span> (سرعة ثابتة).</p>
+  <p><span class="m">ق = ك(0) + 5(1) = 5</span> نيوتن</p>
+</div>
+
+<h3>مثال ٣ — كتلة وعجلة متغيرين</h3>
+<p>جسم كتلته <span class="m">ك = (1 + 2ن)</span> كجم، وسرعته <span class="m">ع̇ = 3ن</span> م/ث. أوجد القوة عند ن = 1.</p>
+<div class="step">
+  <p><span class="m">دك/دن = 2</span>، و <span class="m">ج = د ع̇/د ن = 3</span> م/ث<sup>2</sup>.</p>
+  <p>عند ن = 1: <span class="m">ك = 3</span> كجم، <span class="m">ع̇ = 3</span> م/ث.</p>
+  <p><span class="m">ق = ك ج + ع̇ (دك/دن) = 3(3) + 3(2) = 9 + 6 = 15</span> نيوتن</p>
+</div>
+
+<div class="warn">
+  <b>خد بالك:</b> في حالة الكتلة المتغيرة، مينفعش تستخدم <span class="m">ق = ك ج</span> لوحدها، لأن جزء من القوة بيروح لتغيير كمية الحركة بسبب الكتلة نفسها. وكمان لازم تشتق الكتلة بالنسبة للزمن.
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>عجلة متغيرة: كامل مرتين، والثوابت من الشروط الابتدائية.</li>
+    <li>كتلة متغيرة: ق = ك ج + ع̇ (دك/دن).</li>
+    <li>كتلة ثابتة: القانون بيرجع لـ ق = ك ج.</li>
+    <li>سرعة ثابتة مع كتلة متغيرة: ق = ع̇ (دك/دن).</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات التطبيقية — الديناميكا: حركة الأجسام متغيرة الكتلة أو العجلة.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+  <p class="designer">تم التصميم بواسطة Abdulrahman El-Fouly</p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "جسم عجلته ج = 6ن − 4 وسرعته الابتدائية 3 م/ث. سرعته عند ن = 2:", "o": ["7 م/ث", "3 م/ث", "12 م/ث", "4 م/ث"], "c": 0, "e": "ع̇ = 3ن² − 4ن + 3، وعند ن = 2: 12 − 8 + 3 = 7 م/ث.", "eq": "ع̇ = ∫ ج د ن"}, {"q": "عربة كتلتها ك = (2 + ن) كجم تتحرك بسرعة ثابتة 5 م/ث. القوة المؤثرة:", "o": ["5 نيوتن", "10 نيوتن", "2 نيوتن", "صفر"], "c": 0, "e": "ج = 0 لأن السرعة ثابتة، فق = ع̇ دك/دن = 5 × 1 = 5 نيوتن.", "eq": "ق = ع̇ (دك/دن)"}, {"q": "قانون نيوتن التاني في حالة الكتلة المتغيرة:", "o": ["ق = ك ج + ع̇ (دك/دن)", "ق = ك ج", "ق = ع̇ (دك/دن)", "ق = ك ع̇"], "c": 0, "e": "القوة = معدل تغير كمية الحركة = ك ج + ع̇ دك/دن.", "eq": "ق = د(ك ع̇)/د ن"}, {"q": "جسم كتلته ك = (1 + 2ن) وسرعته ع̇ = 3ن. القوة عند ن = 1:", "o": ["15 نيوتن", "9 نيوتن", "6 نيوتن", "3 نيوتن"], "c": 0, "e": "ك = 3، ج = 3، دك/دن = 2، فق = 3(3) + 3(2) = 15 نيوتن.", "eq": "ق = ك ج + ع̇ دك/دن"}, {"q": "لو الكتلة ثابتة، قانون الكتلة المتغيرة بيرجع لـ:", "o": ["ق = ك ج", "ق = صفر", "ق = ع̇ دك/دن", "ق = ك ع̇"], "c": 0, "e": "لو الكتلة ثابتة فدك/دن = 0، والحد التاني بيختفي، فيبقى ق = ك ج.", "eq": "دك/دن = 0"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
