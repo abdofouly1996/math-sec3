@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>الشغل | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">الشغل / <b>الدرس 34</b></div>
+</header>
+<main class="container">
+  <h1>الشغل</h1>
+  <p class="lesson-meta">ديناميكا · الشغل والطاقة · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson34.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>الشغل هو اللي بيقيس الأثر الحقيقي للقوة: مش بس القوة، لكن القوة والمسافة اللي الجسم اتحركها في اتجاهها.</p>
+
+<div class="law">
+  <div class="law-t">قانون الشغل</div>
+  <p class="law-f"><span class="m">الشغل = ق × ف × جتا θ</span></p>
+  <ul>
+    <li>θ هي الزاوية بين القوة واتجاه الحركة.</li>
+    <li>لو القوة في اتجاه الحركة: <span class="m">جتا 0 = 1</span> ← الشغل = ق × ف.</li>
+    <li>لو القوة عمودية على الحركة: <span class="m">جتا 90 = 0</span> ← الشغل = صفر.</li>
+    <li>لو القوة مضادة للحركة (زي الاحتكاك): الشغل سالب.</li>
+    <li>وحدته <b>الجول</b> = نيوتن × متر.</li>
+  </ul>
+</div>
+
+<div class="law">
+  <div class="law-t">شغل الوزن</div>
+  <p class="law-f"><span class="m">شغل الوزن = ك جـ × فرق الارتفاع</span></p>
+  <p>لأن الوزن رأسي، فالشغل بيتحسب من المسافة الرأسية بس، مش من المسار.</p>
+</div>
+
+<h3>مثال ١</h3>
+<p>قوة 20 نيوتن حركت جسمًا مسافة 5 متر في اتجاهها. أوجد الشغل.</p>
+<div class="step">
+  <p><span class="m">الشغل = 20 × 5 × جتا 0 = 100</span> جول</p>
+</div>
+
+<h3>مثال ٢ — قوة مايلة</h3>
+<p>قوة 50 نيوتن تؤثر بزاوية 60° على اتجاه الحركة، والجسم تحرك 10 متر. أوجد الشغل.</p>
+<div class="step">
+  <p><span class="m">الشغل = 50 × 10 × جتا 60° = 500 × 0.5 = 250</span> جول</p>
+</div>
+
+<h3>مثال ٣ — شغل الوزن</h3>
+<p>جسم كتلته 5 كجم رُفع رأسيًا مسافة 4 متر (جـ = 9.8). أوجد شغل الوزن.</p>
+<div class="step">
+  <p><span class="m">الوزن = 5 × 9.8 = 49</span> نيوتن، والشغل = <span class="m">49 × 4 = 196</span> جول</p>
+  <p>ولو الجسم نزل نفس المسافة، الشغل = <span class="m">−196</span> جول (الوزن في اتجاه الحركة لكن الإشارة حسب الاتجاه المختار).</p>
+</div>
+
+<div class="warn">
+  <b>خد بالك:</b> لو القوة عمودية على الحركة (زي رد الفعل أو الشد في حركة أفقية)، شغلها = صفر. والاحتكاك شغله سالب دايمًا، لأنه مضاد للحركة.
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>الشغل = ق ف جتا θ، ووحدته الجول.</li>
+    <li>قوة عمودية على الحركة ← شغل صفر.</li>
+    <li>قوة مضادة للحركة ← شغل سالب.</li>
+    <li>شغل الوزن = ك جـ × فرق الارتفاع.</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات التطبيقية — الديناميكا: الشغل.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+  <p class="designer">تم التصميم بواسطة Abdulrahman El-Fouly</p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "قوة 20 نيوتن حركت جسمًا 5 متر في اتجاهها. الشغل:", "o": ["100 جول", "25 جول", "4 جول", "50 جول"], "c": 0, "e": "الشغل = 20 × 5 × جتا 0 = 100 جول.", "eq": "ش = ق ف جتا θ"}, {"q": "قوة 50 نيوتن بزاوية 60° على اتجاه الحركة، والمسافة 10 متر. الشغل:", "o": ["250 جول", "500 جول", "433 جول", "125 جول"], "c": 0, "e": "الشغل = 50 × 10 × جتا 60° = 500 × 0.5 = 250 جول.", "eq": "ش = ق ف جتا θ"}, {"q": "شغل قوة عمودية على اتجاه الحركة:", "o": ["صفر", "ق × ف", "سالب", "ق ف جتا 45"], "c": 0, "e": "جتا 90° = 0، فالشغل = صفر مهما كانت القوة والمسافة.", "eq": "جتا 90° = 0"}, {"q": "جسم 5 كجم رُفع رأسيًا 4 متر (جـ = 9.8). شغل الوزن:", "o": ["196 جول", "49 جول", "20 جول", "392 جول"], "c": 0, "e": "الوزن = 49 نيوتن، والشغل = 49 × 4 = 196 جول.", "eq": "ش = ك جـ × ف"}, {"q": "وحدة الشغل هي:", "o": ["الجول", "النيوتن", "الواط", "نيوتن.ثانية"], "c": 0, "e": "الجول = نيوتن × متر، وهو وحدة الشغل والطاقة.", "eq": "1 جول = 1 نيوتن.متر"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>القدرة | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">القدرة / <b>الدرس 36</b></div>
+</header>
+<main class="container">
+  <h1>القدرة</h1>
+  <p class="lesson-meta">ديناميكا · الشغل والطاقة · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson36.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>القدرة بتقيس سرعة إنجاز الشغل، مش مقدار الشغل نفسه. مكنتين ممكن يعملوا نفس الشغل، بس واحدة أسرع، فقدرتها أعلى.</p>
+
+<div class="law">
+  <div class="law-t">قوانين القدرة</div>
+  <p class="law-f"><span class="m">القدرة = الشغل ÷ الزمن = ق × ع̇</span></p>
+  <ul>
+    <li>الوحدة: <b>الواط</b> = جول/ثانية.</li>
+    <li>1 كيلوواط = 1000 واط.</li>
+    <li>لو الحركة بسرعة ثابتة: <span class="m">القدرة = القوة × السرعة</span>.</li>
+  </ul>
+</div>
+
+<h3>مثال ١</h3>
+<p>شغل مقداره 600 جول أُنجز في 4 ثوان. أوجد القدرة.</p>
+<div class="step">
+  <p><span class="m">القدرة = 600 ÷ 4 = 150</span> واط</p>
+</div>
+
+<h3>مثال ٢ — قوة وسرعة</h3>
+<p>سيارة تسير بسرعة ثابتة 5 م/ث ومحركها بيبذل قوة 200 نيوتن. أوجد القدرة.</p>
+<div class="step">
+  <p><span class="m">القدرة = 200 × 5 = 1000</span> واط = 1 كيلوواط</p>
+</div>
+
+<h3>مثال ٣ — رفع جسم</h3>
+<p>ونش رفع جسمًا كتلته 100 كجم مسافة 6 متر في 10 ثوان بسرعة ثابتة (جـ = 9.8). أوجد القدرة.</p>
+<div class="step">
+  <p>القوة = الوزن = <span class="m">100 × 9.8 = 980</span> نيوتن</p>
+  <p>الشغل = <span class="m">980 × 6 = 5880</span> جول</p>
+  <p>القدرة = <span class="m">5880 ÷ 10 = 588</span> واط</p>
+</div>
+
+<h3>مثال ٤ — من القدرة للشغل</h3>
+<p>محرك قدرته 500 واط يعمل 12 ثانية. أوجد الشغل.</p>
+<div class="step">
+  <p><span class="m">الشغل = القدرة × الزمن = 500 × 12 = 6000</span> جول</p>
+</div>
+
+<div class="warn">
+  <b>خد بالك:</b> الواط = جول/ثانية، فلو الزمن بالدقائق حوّله لثواني الأول. وفي مسائل الرفع بسرعة ثابتة، القوة = الوزن (مفيش عجلة).
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>القدرة = الشغل ÷ الزمن، ووحدتها الواط.</li>
+    <li>بسرعة ثابتة: القدرة = القوة × السرعة.</li>
+    <li>1 كيلوواط = 1000 واط.</li>
+    <li>الشغل = القدرة × الزمن.</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات التطبيقية — الديناميكا: القدرة.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+  <p class="designer">تم التصميم بواسطة Abdulrahman El-Fouly</p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "شغل 600 جول في 4 ثوان. القدرة:", "o": ["150 واط", "600 واط", "2400 واط", "4 واط"], "c": 0, "e": "القدرة = 600 ÷ 4 = 150 واط.", "eq": "ق = ش ÷ ن"}, {"q": "سيارة بسرعة ثابتة 5 م/ث وقوة 200 نيوتن. القدرة:", "o": ["1000 واط", "40 واط", "205 واط", "500 واط"], "c": 0, "e": "القدرة = ق × ع̇ = 200 × 5 = 1000 واط = 1 كيلوواط.", "eq": "ق = ق ع̇"}, {"q": "ونش رفع 100 كجم مسافة 6 متر في 10 ثوان (جـ = 9.8). القدرة:", "o": ["588 واط", "980 واط", "5880 واط", "98 واط"], "c": 0, "e": "القوة 980 نيوتن، الشغل 5880 جول، القدرة 5880 ÷ 10 = 588 واط.", "eq": "ق = ش ÷ ن"}, {"q": "محرك 500 واط يعمل 12 ثانية. الشغل:", "o": ["6000 جول", "41.7 جول", "500 جول", "1200 جول"], "c": 0, "e": "الشغل = القدرة × الزمن = 500 × 12 = 6000 جول.", "eq": "ش = ق ن"}, {"q": "وحدة القدرة هي:", "o": ["الواط", "الجول", "النيوتن", "نيوتن.متر"], "c": 0, "e": "الواط = جول/ثانية، وهو وحدة القدرة.", "eq": "1 واط = 1 جول/ث"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>

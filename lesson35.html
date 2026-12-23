@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>الطاقة | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">الطاقة / <b>الدرس 35</b></div>
+</header>
+<main class="container">
+  <h1>الطاقة</h1>
+  <p class="lesson-meta">ديناميكا · الشغل والطاقة · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson35.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>الطاقة قدرة الجسم على أداء شغل. وفي المنهج نوعان: طاقة الحركة وطاقة الوضع، والعلاقة بينهم وبين الشغل هي مبدأ الشغل والطاقة.</p>
+
+<div class="law">
+  <div class="law-t">قوانين الطاقة</div>
+  <ul>
+    <li><b>طاقة الحركة:</b> <span class="m">ط<sub>ح</sub> = ½ ك ع<sup>2</sup></span> (جول)</li>
+    <li><b>طاقة الوضع:</b> <span class="m">ط<sub>و</sub> = ك جـ ف</span> (جول)</li>
+    <li><b>مبدأ الشغل والطاقة:</b> <span class="m">الشغل الكلي = ½ ك ع<sub>2</sub><sup>2</sup> − ½ ك ع<sub>1</sub><sup>2</sup></span></li>
+    <li>في غياب المقاومة: <span class="m">ط<sub>ح</sub> + ط<sub>و</sub> = ثابت</span> (حفظ الطاقة الميكانيكية).</li>
+  </ul>
+</div>
+
+<h3>مثال ١</h3>
+<p>جسم كتلته 2 كجم يتحرك بسرعة 3 م/ث. أوجد طاقة حركته.</p>
+<div class="step">
+  <p><span class="m">ط<sub>ح</sub> = ½ × 2 × 9 = 9</span> جول</p>
+</div>
+
+<h3>مثال ٢</h3>
+<p>جسم كتلته 5 كجم على ارتفاع 4 متر (جـ = 9.8). أوجد طاقة وضعه.</p>
+<div class="step">
+  <p><span class="m">ط<sub>و</sub> = 5 × 9.8 × 4 = 196</span> جول</p>
+</div>
+
+<h3>مثال ٣ — مبدأ الشغل والطاقة</h3>
+<p>جسم 2 كجم سرعته 3 م/ث، أثرت عليه قوة حتى وصلت سرعته 7 م/ث. أوجد الشغل المبذول.</p>
+<div class="step">
+  <p><span class="m">ط<sub>ح1</sub> = ½(2)(9) = 9</span> جول، و <span class="m">ط<sub>ح2</sub> = ½(2)(49) = 49</span> جول</p>
+  <p><span class="m">الشغل = 49 − 9 = 40</span> جول</p>
+</div>
+
+<h3>مثال ٤ — السقوط الحر</h3>
+<p>جسم سقط من ارتفاع 5 متر من السكون. أوجد سرعته عند الوصول للأرض (جـ = 9.8).</p>
+<div class="step">
+  <p>من حفظ الطاقة: <span class="m">ك جـ ف = ½ ك ع<sup>2</sup></span> ← <span class="m">ع<sup>2</sup> = 2 جـ ف</span></p>
+  <p><span class="m">ع = جذر(2 × 9.8 × 5) = جذر 98 ≈ 9.9</span> م/ث</p>
+</div>
+
+<div class="warn">
+  <b>خد بالك:</b> طاقة الحركة بتعتمد على مربع السرعة، فمضاعفة السرعة بتضاعف الطاقة أربع مرات. وفي وجود الاحتكاك، جزء من الطاقة بيتحول لحرارة، فالشغل الكلي بيقل.
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>ط<sub>ح</sub> = ½ ك ع²، و ط<sub>و</sub> = ك جـ ف.</li>
+    <li>الشغل الكلي = التغير في طاقة الحركة.</li>
+    <li>في غياب المقاومة، مجموع الطاقة ثابت.</li>
+    <li>السقوط الحر: ع² = 2 جـ ف.</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات التطبيقية — الديناميكا: الطاقة.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+  <p class="designer">تم التصميم بواسطة Abdulrahman El-Fouly</p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "جسم 2 كجم سرعته 3 م/ث. طاقة حركته:", "o": ["9 جول", "18 جول", "6 جول", "3 جول"], "c": 0, "e": "ط_ح = ½ × 2 × 9 = 9 جول.", "eq": "ط_ح = ½ ك ع²"}, {"q": "جسم 5 كجم على ارتفاع 4 متر (جـ = 9.8). طاقة وضعه:", "o": ["196 جول", "49 جول", "20 جول", "9.8 جول"], "c": 0, "e": "ط_و = 5 × 9.8 × 4 = 196 جول.", "eq": "ط_و = ك جـ ف"}, {"q": "جسم 2 كجم سرعته من 3 إلى 7 م/ث. الشغل المبذول:", "o": ["40 جول", "58 جول", "20 جول", "49 جول"], "c": 0, "e": "ط_ح1 = 9، ط_ح2 = 49، والشغل = 49 − 9 = 40 جول.", "eq": "ش = Δط_ح"}, {"q": "جسم سقط من ارتفاع 5 متر من السكون (جـ = 9.8). سرعته عند الأرض:", "o": ["≈ 9.9 م/ث", "≈ 5 م/ث", "≈ 49 م/ث", "≈ 2 م/ث"], "c": 0, "e": "ع² = 2 × 9.8 × 5 = 98، فع = جذر 98 ≈ 9.9 م/ث.", "eq": "ع² = 2 جـ ف"}, {"q": "لو مضاعفنا سرعة جسم، طاقة حركته:", "o": ["تتضاعف أربع مرات", "تتضاعف مرتين", "تفضل زي ما هي", "تقل للنص"], "c": 0, "e": "ط_ح تتناسب مع مربع السرعة، فمضاعفة السرعة تضاعف الطاقة 4 مرات.", "eq": "ط_ح ∝ ع²"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
