@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>النظام الإحداثي المتعامد في ثلاثة أبعاد | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">الجبر والهندسة الفراغية / الوحدة الثالثة / <b>الدرس 7</b></div>
+</header>
+<main class="container">
+  <h1>النظام الإحداثي المتعامد في ثلاثة أبعاد</h1>
+  <p class="lesson-meta">الجبر والهندسة الفراغية · الهندسة والقياس في بعدين وتلاتة أبعاد · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson7.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+    <h2><span class="n">1</span> المحاور الثلاثة والمستويات الإحداثية</h2>
+    <p>في المستوى كنا بنحدد النقطة بإحداثيين، س وص. في الفراغ محتاجين إحداثي تالت، لأن النقطة بقت في مكان له عمق. فبناخد تلات محاور متعامدة بتتقاطع كلها في نقطة واحدة اسمها <b>نقطة الأصل</b>:</p>
+    <ul>
+      <li><b>محور س</b> (الأفقي)، و<b>محور ص</b> (الرأسي)، و<b>محور ع</b> (العمودي على المستوى اللي فيه س وص).</li>
+      <li>المحاور بتقسم الفراغ لثلاثة <b>مستويات إحداثية</b>: المستوى <span class="m">س ص</span>، والمستوى <span class="m">ص ع</span>، والمستوى <span class="m">س ع</span>.</li>
+      <li>أي نقطة في الفراغ بقت بتتحدد بثلاثة أرقام: <span class="m">(س ، ص ، ع)</span>.</li>
+    </ul>
+
+    <h2><span class="n">2</span> بعد النقطة عن المستويات والمحاور</h2>
+    <p>ده نوع سؤال بييجي كتير، وقاعدته إنك تبص على الإحداثي اللي «خارج» المستوى:</p>
+    <table class="units">
+      <tr><th>المطلوب</th><th>القاعدة</th></tr>
+      <tr><td>بعد النقطة عن المستوى س ص</td><td class="m">|ع|</td></tr>
+      <tr><td>بعد النقطة عن المستوى ص ع</td><td class="m">|س|</td></tr>
+      <tr><td>بعد النقطة عن المستوى س ع</td><td class="m">|ص|</td></tr>
+      <tr><td>بعد النقطة عن محور س</td><td class="m">جذر(ص² + ع²)</td></tr>
+      <tr><td>بعد النقطة عن محور ص</td><td class="m">جذر(س² + ع²)</td></tr>
+      <tr><td>بعد النقطة عن محور ع</td><td class="m">جذر(س² + ص²)</td></tr>
+    </table>
+    <div class="tip"><b>ليه؟</b> المستوى <span class="m">س ص</span> هو المستوى اللي عنده <span class="m">ع = 0</span>، فالبعد عنه هو الإحداثي اللي بيتغيّر وهو ع. وبعد النقطة عن المحور بيتحسب بفيثاغورس في المستوى العمودي على المحور.</div>
+
+    <h2><span class="n">3</span> البعد بين نقطتين في الفراغ</h2>
+    <div class="law">
+      <div class="law-t">البعد بين نقطتين</div>
+      <div class="law-f">أ ب = جذر[(س₂ − س₁)² + (ص₂ − ص₁)² + (ع₂ − ع₁)²]</div>
+      <div class="law-n">نفس قانون المسافة في المستوى، بس بزيادة الحد التالت. اطرح الإحداثيات بالترتيب، ربّع، اجمع، وخد الجذر.</div>
+      <div class="law-s"><b>أ (س₁ ، ص₁ ، ع₁)</b> · <b>ب (س₂ ، ص₂ ، ع₂)</b></div>
+    </div>
+    <div class="warn"><b>خد بالك:</b> الطرح ممكن يطلع سالب، بس التربيع بيشيل الإشارة، فمفيش مسافة سالبة. وأي إحداثي متساوي في النقطتين بيطلع حده صفر، وده بيقصّر الحساب.</div>
+
+    <h2><span class="n">4</span> إحداثيات منتصف قطعة مستقيمة</h2>
+    <div class="law">
+      <div class="law-t">المنتصف</div>
+      <div class="law-f">ج = [ (س₁ + س₂)/2 ، (ص₁ + ص₂)/2 ، (ع₁ + ع₂)/2 ]</div>
+      <div class="law-n">متوسط الإحداثيين في كل اتجاه. ولو إنت عارف المنتصف وطرف واحد، الطرف التاني = 2 × المنتصف − الطرف المعروف.</div>
+    </div>
+
+    <h2><span class="n">5</span> أمثلة محلولة</h2>
+    <div class="example">
+      <div class="t">مثال 1: أوجد البعد بين أ(1 ، 2 ، 3) و ب(4 ، 6 ، 3)</div>
+      <div class="steps">
+        <span class="m">أ ب = جذر[(4−1)² + (6−2)² + (3−3)²]</span><br>
+        <span class="m">= جذر[9 + 16 + 0] = جذر 25 = 5</span><br>
+        <b>الناتج:</b> 5 وحدات
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 2: أوجد بعد النقطة (6 ، −1 ، 2) عن المستوى س ع</div>
+      <div class="steps">
+        المستوى س ع عنده <span class="m">ص = 0</span>، فالبعد هو <span class="m">|ص|</span><br>
+        <span class="m">|−1| = 1</span><br>
+        <b>الناتج:</b> وحدة واحدة
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 3: أوجد إحداثيات منتصف القطعة أ ب حيث أ(−1 ، 4 ، 3) و ب(3 ، 0 ، 7)</div>
+      <div class="steps">
+        <span class="m">س = (−1 + 3)/2 = 1</span> · <span class="m">ص = (4 + 0)/2 = 2</span> · <span class="m">ع = (3 + 7)/2 = 5</span><br>
+        <b>الناتج:</b> <span class="m">(1 ، 2 ، 5)</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 4: ج(−1 ، 4 ، 2) منتصف أ ب، و ب(−3 ، 6 ، 4). أوجد أ</div>
+      <div class="steps">
+        <span class="m">أ = 2ج − ب</span><br>
+        <span class="m">س = 2(−1) − (−3) = −2 + 3 = 1</span><br>
+        <span class="m">ص = 2(4) − 6 = 2</span> · <span class="m">ع = 2(2) − 4 = 0</span><br>
+        <b>الناتج:</b> <span class="m">أ (1 ، 2 ، 0)</span>
+      </div>
+    </div>
+
+    <h2><span class="n">6</span> جرّب بنفسك</h2>
+    <div class="try">
+      <b>1)</b> أوجد بعد النقطة (2 ، −3 ، 5) عن المستوى س ص. &nbsp; <b>الإجابة:</b> <span class="m">|5| = 5</span><br>
+      <b>2)</b> أوجد منتصف (−2 ، 0 ، 4) و (4 ، 6 ، 0). &nbsp; <b>الإجابة:</b> <span class="m">(1 ، 3 ، 2)</span><br>
+      <b>3)</b> أوجد بعد النقطة (3 ، 4 ، 0) عن محور ع. &nbsp; <b>الإجابة:</b> <span class="m">جذر(9 + 16) = 5</span>
+    </div>
+
+    <h2><span class="n">7</span> خلاصة الدرس</h2>
+    <div class="summary">
+      <b>خلاصة في 4 سطور</b>
+      <ul>
+        <li>النقطة في الفراغ <span class="m">(س ، ص ، ع)</span>، والمحاور متعامدة وتتقاطع في نقطة الأصل.</li>
+        <li>بعد النقطة عن المستوى الإحداثي = القيمة المطلقة للإحداثي العمودي عليه.</li>
+        <li>البعد بين نقطتين = جذر مجموع مربعات فروق الإحداثيات.</li>
+        <li>المنتصف = متوسط الإحداثيات، والطرف التاني = 2 × المنتصف − الطرف.</li>
+      </ul>
+    </div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الجبر والهندسة الفراغية، الوحدة الثالثة (الهندسة والقياس في بعدين وثلاثة أبعاد)، الدرس ٣-١.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "بعد النقطة (2 ، −3 ، 5) عن المستوى س ص يساوي:", "o": ["5", "2", "3", "جذر 38"], "c": 0, "e": "المستوى س ص عنده ع = 0، فالبعد هو |ع| = |5| = 5.", "eq": "|ع| = 5"}, {"q": "البعد بين النقطتين (1 ، 2 ، 3) و (4 ، 6 ، 3) يساوي:", "o": ["5", "7", "جذر 26", "3"], "c": 0, "e": "جذر[(4−1)² + (6−2)² + 0] = جذر(9 + 16) = جذر 25 = 5.", "eq": "جذر(9+16) = 5"}, {"q": "منتصف القطعة اللي طرفاها (−2 ، 0 ، 4) و (4 ، 6 ، 0) هو:", "o": ["(1 ، 3 ، 2)", "(2 ، 6 ، 4)", "(1 ، 3 ، 4)", "(−1 ، 3 ، 2)"], "c": 0, "e": "متوسط كل إحداثي: س = (−2+4)/2 = 1، ص = (0+6)/2 = 3، ع = (4+0)/2 = 2.", "eq": "(1 ، 3 ، 2)"}, {"q": "بعد النقطة (3 ، 4 ، 0) عن محور ع يساوي:", "o": ["5", "3", "4", "جذر 7"], "c": 0, "e": "البعد عن محور ع = جذر(س² + ص²) = جذر(9 + 16) = 5. الإحداثي ع مش داخل في الحساب.", "eq": "جذر(9+16) = 5"}, {"q": "إذا كانت النقطة (س ، ص ، 0) فإنها تقع على:", "o": ["المستوى س ص", "محور ع", "المستوى ص ع", "محور ص"], "c": 0, "e": "ع = 0 معناه إن النقطة على المستوى اللي عنده ع = 0، وهو المستوى س ص.", "eq": "ع = 0 ← المستوى س ص"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
