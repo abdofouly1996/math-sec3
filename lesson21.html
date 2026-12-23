@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>قواعد التكامل غير المحدد | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">قواعد التكامل غير المحدد / <b>الدرس 21</b></div>
+</header>
+<main class="container">
+  <h1>قواعد التكامل غير المحدد</h1>
+  <p class="lesson-meta">التكامل وتطبيقاته · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson21.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>لو الاشتقاق بياخدك من الدالة لمشتقتها، التكامل بيرجعك من المشتقة للدالة الأصلية. وعشان كده بنسميه <b>عكس الاشتقاق</b>، والثابت ث اللي بنضيفه في الآخر هو اللي بيميز التكامل غير المحدد، لأن كل الدوال اللي بتختلف بثابت ليها نفس المشتقة.</p>
+
+<div class="law">
+  <div class="law-t">القواعد الأساسية</div>
+  <table class="units">
+    <tr><th>التكامل</th><th>الناتج</th><th>الشرط</th></tr>
+    <tr><td><span class="m">∫ س<sup>ن</sup> دس</span></td><td><span class="m">س<sup>ن+1</sup>/(ن+1) + ث</span></td><td><span class="m">ن ≠ −1</span></td></tr>
+    <tr><td><span class="m">∫ (1/س) دس</span></td><td><span class="m">لو|س| + ث</span></td><td><span class="m">س ≠ 0</span></td></tr>
+    <tr><td><span class="m">∫ هـ<sup>س</sup> دس</span></td><td><span class="m">هـ<sup>س</sup> + ث</span></td><td>—</td></tr>
+    <tr><td><span class="m">∫ أ<sup>س</sup> دس</span></td><td><span class="m">أ<sup>س</sup>/لو أ + ث</span></td><td><span class="m">أ &gt; 0، أ ≠ 1</span></td></tr>
+    <tr><td><span class="m">∫ جا س دس</span></td><td><span class="m">− جتا س + ث</span></td><td>—</td></tr>
+    <tr><td><span class="m">∫ جتا س دس</span></td><td><span class="m">جا س + ث</span></td><td>—</td></tr>
+    <tr><td><span class="m">∫ قا<sup>2</sup> س دس</span></td><td><span class="m">ظا س + ث</span></td><td>—</td></tr>
+  </table>
+</div>
+
+<div class="law">
+  <div class="law-t">خطية التكامل</div>
+  <p><span class="m">∫ [ك د(س) ± هـ(س)] دس = ك ∫ د(س) دس ± ∫ هـ(س) دس</span></p>
+  <p>يعني تكامل كل حد لوحده، والثابت المضروب يطلع برة التكامل.</p>
+</div>
+
+<div class="warn">
+  <b>خد بالك:</b> التكامل مش زي الاشتقاق في قاعدة الضرب والقسمة. مفيش قاعدة مباشرة لضرب دالتين، ومفيش «تكامل الضرب = ضرب التكاملين». في الحالة دي بنبسّط المقدار الأول أو نستخدم التعويض (وده في درس لاحق).
+</div>
+
+<h3>مثال ١</h3>
+<p>أوجد <span class="m">∫ (3س<sup>2</sup> + 4س − 5) دس</span>.</p>
+<div class="step">
+  <p>كل حد لوحده: <span class="m">3 × س<sup>3</sup>/3 + 4 × س<sup>2</sup>/2 − 5س + ث</span></p>
+  <p>النتيجة: <span class="m">س<sup>3</sup> + 2س<sup>2</sup> − 5س + ث</span></p>
+  <p>التحقق بالاشتقاق: <span class="m">3س<sup>2</sup> + 4س − 5</span> ✔ نفس المقدار الأصلي.</p>
+</div>
+
+<h3>مثال ٢</h3>
+<p>أوجد <span class="m">∫ (2/س + هـ<sup>س</sup>) دس</span>.</p>
+<div class="step">
+  <p><span class="m">2 ∫ (1/س) دس + ∫ هـ<sup>س</sup> دس = 2 لو|س| + هـ<sup>س</sup> + ث</span></p>
+  <p>التحقق: مشتقة <span class="m">2 لو|س|</span> هي <span class="m">2/س</span>، ومشتقة <span class="m">هـ<sup>س</sup></span> هي <span class="m">هـ<sup>س</sup></span> ✔</p>
+</div>
+
+<h3>مثال ٣</h3>
+<p>أوجد <span class="m">∫ (جا س + قا<sup>2</sup> س) دس</span>.</p>
+<div class="step">
+  <p><span class="m">− جتا س + ظا س + ث</span></p>
+  <p>التحقق: مشتقة <span class="m">−جتا س</span> هي <span class="m">جا س</span>، ومشتقة <span class="m">ظا س</span> هي <span class="m">قا<sup>2</sup> س</span> ✔</p>
+</div>
+
+<h3>مثال ٤ — قوة كسرية</h3>
+<p>أوجد <span class="m">∫ س√س دس</span>.</p>
+<div class="step">
+  <p><span class="m">س√س = س<sup>1</sup> × س<sup>1/2</sup> = س<sup>3/2</sup></span></p>
+  <p><span class="m">∫ س<sup>3/2</sup> دس = س<sup>5/2</sup>/(5/2) + ث = (2/5) س<sup>5/2</sup> + ث</span></p>
+  <p>التحقق: مشتقة <span class="m">(2/5) س<sup>5/2</sup></span> = <span class="m">(2/5)(5/2) س<sup>3/2</sup> = س<sup>3/2</sup></span> ✔</p>
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>التكامل عكس الاشتقاق، ومعه ثابت ث دايمًا في غير المحدد.</li>
+    <li>قوة: زوّد الأس واحد واقسم على الأس الجديد.</li>
+    <li>الحالة ن = −1 ليها قانون خاص: لو|س|.</li>
+    <li>أي تكامل تتحقق منه بالاشتقاق، ودي أضمن طريقة تتأكد بيها من إجابتك.</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات البحتة — التكامل وتطبيقاته: التكامل غير المحدد.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "∫ س⁵ دس يساوي:", "o": ["س⁶/6 + ث", "5س⁴ + ث", "س⁶ + ث", "س⁴/4 + ث"], "c": 0, "e": "قاعدة القوة: زوّد الأس واحد واقسم على الأس الجديد، فيبقى س⁶/6 + ث.", "eq": "∫ س⁵ دس = س⁶/6 + ث"}, {"q": "∫ (1/س) دس يساوي:", "o": ["لو|س| + ث", "1/س² + ث", "−1/س² + ث", "س + ث"], "c": 0, "e": "الحالة الاستثنائية ن = −1: التكامل لو|س| + ث، ومشتقتها 1/س.", "eq": "∫ (1/س) دس = لو|س| + ث"}, {"q": "∫ قا² س دس يساوي:", "o": ["ظا س + ث", "−ظا س + ث", "قا س + ث", "جتا س + ث"], "c": 0, "e": "مشتقة ظا س هي قا² س، فالتكامل ظا س + ث.", "eq": "∫ قا² س دس = ظا س + ث"}, {"q": "∫ (3س² − 2) دس يساوي:", "o": ["س³ − 2س + ث", "6س + ث", "3س³ − 2س + ث", "س³ − 2 + ث"], "c": 0, "e": "3س³/3 − 2س + ث = س³ − 2س + ث، والتحقق بالاشتقاق يرجّع 3س² − 2.", "eq": "س³ − 2س + ث"}, {"q": "أضمن طريقة تتأكد بيها من ناتج تكامل:", "o": ["تشتق الناتج وترجع للمقدار الأصلي", "تعوض س = 0", "تضرب في 2", "تجمع الأسس"], "c": 0, "e": "التكامل عكس الاشتقاق، فمشتقة الناتج لازم تساوي المقدار اللي جوه التكامل.", "eq": "د/دس [الناتج] = المقدار الأصلي"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
