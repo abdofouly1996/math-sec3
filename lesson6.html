@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>الجذور التكعيبية للواحد الصحيح | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">الجبر والهندسة الفراغية / الوحدة الثانية / <b>الدرس 6</b></div>
+</header>
+<main class="container">
+  <h1>الجذور التكعيبية للواحد الصحيح</h1>
+  <p class="lesson-meta">الجبر والهندسة الفراغية · الأعداد المركبة · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson6.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+    <h2><span class="n">1</span> يعني إيه جذور تكعيبية للواحد؟</h2>
+    <p>بنحل المعادلة <span class="m">ع³ = 1</span>. الواحد نفسه جذر طبعًا، بس فيه جذرين تانيين مركبين، لأن المعادلة من الدرجة التالتة، فلازم يكون لها 3 جذور. الجذور دي هي <b>الجذور التكعيبية للواحد الصحيح</b>، وبنرمز لواحد منهم بالرمز <span class="m">ω</span> (أوميجا).</p>
+    <div class="law">
+      <div class="law-t">الجذور التكعيبية للواحد</div>
+      <div class="law-f">1 ، ω = −1/2 + (√3/2) ت ، ω² = −1/2 − (√3/2) ت</div>
+      <div class="law-n">التلاتة على دائرة الوحدة (مقياسهم 1)، وبيفصلوا بعض بزاوية 120°، فبيرسموا مثلث متساوي الأضلاع.</div>
+      <div class="law-s"><b>ω³ = 1</b> · <b>ω ≠ 1</b> · <b>|ω| = 1</b></div>
+    </div>
+
+    <h2><span class="n">2</span> الخواص اللي عليها كل الأسئلة</h2>
+    <p>الدرس ده كله بيتحل بأربع خواص، لو حفظتهم مش هتغلط في أي سؤال:</p>
+    <div class="law">
+      <div class="law-t">خواص ω</div>
+      <div class="law-f">ω³ = 1 · 1 + ω + ω² = 0 · ω² = ω̄ · ω³ = 1</div>
+      <div class="law-n">أهم واحدة هي الثانية: 1 + ω + ω² = 0، ومنها ω² = −1 − ω. الخواص دي هي اللي بتحوّل أي مقدار معقد لرقم بسيط.</div>
+      <div class="law-s"><b>ω̄</b> المترافق (نفس المقياس وسعة معاكسة) · <b>ω³ = 1</b> يعني القوى بتتكرر كل 3</div>
+    </div>
+    <table class="units">
+      <tr><th>الأُس</th><th>الناتج</th></tr>
+      <tr><td>3ك</td><td class="ltr">1</td></tr>
+      <tr><td>3ك + 1</td><td class="ltr">ω</td></tr>
+      <tr><td>3ك + 2</td><td class="ltr">ω²</td></tr>
+    </table>
+    <div class="tip"><b>طريقة الحساب:</b> عايز <span class="m">ωⁿ</span> لأي ن؟ اقسم ن على 3 وخد الباقي. الباقي صفر يبقى 1، الباقي 1 يبقى ω، الباقي 2 يبقى ω². مش محتاج تحسب أي حاجة تانية.</div>
+
+    <h2><span class="n">3</span> نتائج بتتسأل كتير</h2>
+    <ul>
+      <li><span class="m">1 + ω = −ω²</span>، لأن <span class="m">1 + ω + ω² = 0</span>.</li>
+      <li><span class="m">(1 + ω)² = ω</span>: لأن <span class="m">(1 + ω)² = (−ω²)² = ω⁴ = ω³ × ω = ω</span>.</li>
+      <li><span class="m">ω × ω² = ω³ = 1</span>، يعني ω² هو مقلوب ω.</li>
+      <li><span class="m">(1 − ω)² = 1 − 2ω + ω² = −3ω</span>، لأن <span class="m">1 + ω² = −ω</span>.</li>
+    </ul>
+    <div class="warn"><b>أشهر غلطة:</b> إنك تعوّض ω بقيمتها العددية وتدخل في حسابات طويلة. إنت مش محتاج القيمة، إنت محتاج الخواص. أي مقدار فيه ω بيتحول بـ <span class="m">ω² = −1 − ω</span> أو <span class="m">ω³ = 1</span> لحد ما يبسط.</div>
+
+    <h2><span class="n">4</span> أمثلة محلولة</h2>
+    <div class="example">
+      <div class="t">مثال 1: أوجد قيمة ω²⁰²⁴</div>
+      <div class="steps">
+        نقسم 2024 على 3: <span class="m">2024 = 3 × 674 + 2</span>، الباقي 2<br>
+        <span class="m">ω²⁰²⁴ = (ω³)⁶⁷⁴ × ω² = 1 × ω² = ω²</span><br>
+        <b>الناتج:</b> <span class="m">ω²</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 2: أوجد قيمة (1 + ω − ω²)³</div>
+      <div class="steps">
+        من الخاصية <span class="m">1 + ω = −ω²</span><br>
+        <span class="m">1 + ω − ω² = −ω² − ω² = −2ω²</span><br>
+        <span class="m">(−2ω²)³ = −8 ω⁶ = −8 (ω³)² = −8 × 1 = −8</span><br>
+        <b>الناتج:</b> −8
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 3: أوجد قيمة (1 + ω)² + (1 + ω²)²</div>
+      <div class="steps">
+        <span class="m">(1 + ω)² = ω</span> (من النتائج فوق)<br>
+        وبالمثل <span class="m">(1 + ω²)² = ω²</span><br>
+        <span class="m">ω + ω² = −1</span> (لأن <span class="m">1 + ω + ω² = 0</span>)<br>
+        <b>الناتج:</b> −1
+      </div>
+    </div>
+
+    <h2><span class="n">5</span> جرّب بنفسك</h2>
+    <div class="try">
+      <b>1)</b> أوجد <span class="m">ω²⁰²⁷</span>. &nbsp; <b>الإجابة:</b> 2027 = 3 × 675 + 2، الباقي 2، يبقى <span class="m">ω²</span><br>
+      <b>2)</b> أوجد <span class="m">ω⁵ + ω⁴</span>. &nbsp; <b>الإجابة:</b> <span class="m">ω² + ω = −1</span><br>
+      <b>3)</b> أوجد <span class="m">(ω − ω²)²</span>. &nbsp; <b>الإجابة:</b> <span class="m">ω² − 2ω³ + ω⁴ = ω² − 2 + ω = −3</span>
+    </div>
+
+    <h2><span class="n">6</span> خلاصة الدرس</h2>
+    <div class="summary">
+      <b>خلاصة في 4 سطور</b>
+      <ul>
+        <li>الجذور التكعيبية للواحد: <span class="m">1</span> و <span class="m">ω</span> و <span class="m">ω²</span>، ومجموعهم صفر.</li>
+        <li><span class="m">ω³ = 1</span>، فقوى ω بتتكرر كل 3، والحساب بالباقي من القسمة على 3.</li>
+        <li><span class="m">ω² = −1 − ω</span> و <span class="m">(1 + ω)² = ω</span>، ودي اللي بتبسّط أي مقدار.</li>
+        <li>المترافق <span class="m">ω̄ = ω²</span>، والمقياس واحد للثلاثة.</li>
+      </ul>
+    </div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الجبر والهندسة الفراغية، الوحدة الثانية (الأعداد المركبة)، الدرس ٢-٣.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "قيمة 1 + ω + ω² تساوي:", "o": ["0", "1", "ω", "3"], "c": 0, "e": "دي أهم خاصية: مجموع الجذور التكعيبية للواحد = 0، لأن مجموع الجذور في المعادلة ع³ = 1 يساوي معامل ع² بإشارة مخالفة، وهو صفر.", "eq": "1 + ω + ω² = 0"}, {"q": "قيمة ω²⁰²⁴ تساوي:", "o": ["ω²", "ω", "1", "0"], "c": 0, "e": "نقسم 2024 على 3: الباقي 2، فالقيمة ω². القوى بتتكرر كل 3 لأن ω³ = 1.", "eq": "2024 = 3 × 674 + 2"}, {"q": "قيمة (1 + ω)² تساوي:", "o": ["ω", "ω²", "1", "−1"], "c": 0, "e": "1 + ω = −ω²، وتربيعها: (−ω²)² = ω⁴ = ω³ × ω = ω.", "eq": "(1 + ω)² = ω"}, {"q": "المترافق ω̄ يساوي:", "o": ["ω²", "ω", "1", "−ω"], "c": 0, "e": "ω = −1/2 + (√3/2)ت، ومترافقها −1/2 − (√3/2)ت، وهي بالظبط ω².", "eq": "ω̄ = ω²"}, {"q": "قيمة (1 + ω − ω²)³ تساوي:", "o": ["−8", "8", "−1", "1"], "c": 0, "e": "1 + ω = −ω²، فيبقى المقدار −2ω²، وتكيبه: −8ω⁶ = −8(ω³)² = −8.", "eq": "(−2ω²)³ = −8"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
