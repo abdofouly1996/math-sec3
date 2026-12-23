@@ -142,10 +142,16 @@ def build_lesson(l):
         f.write(page)
 
 
+UNIT_KEY = {}
+for _skey, _sname, _ssub, _units in SECTIONS:
+    for _ukey, _uname in _units:
+        UNIT_KEY[_uname] = _ukey
+
+
 def build_index(lessons):
     by_unit = {}
     for l in lessons:
-        by_unit.setdefault(l["unit"], []).append(l)
+        by_unit.setdefault(UNIT_KEY.get(l["unit"], l["unit"]), []).append(l)
 
     total = len(lessons)
     body = []
