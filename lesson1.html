@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>نظرية ذات الحدين بأُس صحيح موجب | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">الجبر والهندسة الفراغية / الوحدة الأولى / <b>الدرس 1</b></div>
+</header>
+<main class="container">
+  <h1>نظرية ذات الحدين بأُس صحيح موجب</h1>
+  <p class="lesson-meta">الجبر والهندسة الفراغية · نظرية ذات الحدين · 5 أسئلة · صوت ≈5 دقايق</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson1.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+    <h2><span class="n">1</span> إيه معنى «مفكوك» ذات الحدين؟</h2>
+    <p>لما بتكتب <span class="m">(أ + ب)²</span> وتضربها، بتطلع <span class="m">أ² + 2أب + ب²</span>. ولو ضربتها في <span class="m">(أ + ب)</span> كمان مرة، بتطلع <span class="m">أ³ + 3أ²ب + 3أب² + ب³</span>. الطلوع ده بنسميه <b>المفكوك</b>: بدل ما القوس متكرر ومضروب في نفسه، بنكتبه مجموع حدود.</p>
+    <p>نظرية ذات الحدين بتديك قاعدة تكتب بيها المفكوك مباشرة لأي أُس صحيح موجب <span class="m">ن</span>، من غير ما تضرب القوس في نفسه <span class="m">ن</span> مرة.</p>
+    <div class="law">
+      <div class="law-t">نظرية ذات الحدين</div>
+      <div class="law-f">(أ + ب)<sup>ن</sup> = <span style="font-size:15px">Σ</span><sub>ر=0</sub><sup>ن</sup> (ن ق ر) أ<sup>ن−ر</sup> ب<sup>ر</sup></div>
+      <div class="law-n">يعني: أول حد أ<sup>ن</sup>، وآخر حد ب<sup>ن</sup>، والحدود اللي في النص معاملاتها توافيق، وأُسّ أ بينزل واحد واحد وأُسّ ب بيطلع واحد واحد.</div>
+      <div class="law-s"><b>ن</b> أُس صحيح موجب · <b>ر</b> من 0 لـ ن · <b>ن ق ر</b> توفيق</div>
+    </div>
+    <p>أهم أربع حاجات تلاحظها في أي مفكوك:</p>
+    <ul>
+      <li><b>عدد الحدود = ن + 1</b> مش ن. المفكوك التربيعي فيه 3 حدود، والتكعيبي فيه 4.</li>
+      <li>أُسّ <b>أ</b> بيبدأ بـ ن وينتهي بصفر (تنازلي)، وأُسّ <b>ب</b> بيبدأ بصفر وينتهي بـ ن (تصاعدي).</li>
+      <li>في أي حد، مجموع أُسّ أ وأُسّ ب = ن. الحد ده ميزان تقدر تتأكد بيه إنك مش غلط.</li>
+      <li>المعاملات متناظرة: معامل الحد الأول = معامل الحد الأخير = 1.</li>
+    </ul>
+
+    <h2><span class="n">2</span> التوافيق «ن ق ر» — اللي بتحدد المعامل</h2>
+    <p>المعامل في أي حد هو عدد طرق اختيار <span class="m">ر</span> عنصر من <span class="m">ن</span> عنصر، وبنكتبه <span class="m">ن ق ر</span>، وبينحسب بالقانون ده:</p>
+    <div class="law">
+      <div class="law-t">قانون التوافيق</div>
+      <div class="law-f">ن ق ر = ن! / [ ر! (ن − ر)! ]</div>
+      <div class="law-n">مضروب ن مقسوم على مضروب ر في مضروب (ن ناقص ر). وبنستخدم كمان الصيغة العملية: ن ق ر = [ن (ن−1) (ن−2) … ] / ر! بعدد ر من العوامل في البسط.</div>
+      <div class="law-s"><b>ن ق 0 = ن ق ن = 1</b> · <b>ن ق 1 = ن</b> · <b>ن ق ر = ن ق (ن − ر)</b></div>
+    </div>
+    <table class="units">
+      <tr><th>التوفيق</th><th>قيمته</th><th>التوفيق</th><th>قيمته</th></tr>
+      <tr><td>4 ق 0</td><td class="ltr">1</td><td>5 ق 2</td><td class="ltr">10</td></tr>
+      <tr><td>4 ق 1</td><td class="ltr">4</td><td>5 ق 3</td><td class="ltr">10</td></tr>
+      <tr><td>4 ق 2</td><td class="ltr">6</td><td>6 ق 2</td><td class="ltr">15</td></tr>
+      <tr><td>4 ق 3</td><td class="ltr">4</td><td>6 ق 3</td><td class="ltr">20</td></tr>
+      <tr><td>4 ق 4</td><td class="ltr">1</td><td>6 ق 4</td><td class="ltr">15</td></tr>
+    </table>
+    <p>خد بالك من التناظر: <span class="m">6 ق 2 = 6 ق 4 = 15</span>، لأن اختيار 2 معناه إنك سبت 4، فالناتج واحد. الحكاية دي بتوفر عليك حساب كتير.</p>
+
+    <h2><span class="n">3</span> مثلث باسكال</h2>
+    <p>لو رصّيت معاملات المفكوكات ورا بعض، بيطلعلك شكل مثلث، وده <b>مثلث باسكال</b>. قاعدته سهلة: كل صف بيبدأ بـ 1 وينتهي بـ 1، وأي رقم جواه = مجموع الرقمين اللي فوقه بالظبط.</p>
+    <div class="mline">
+      1<br>
+      1&nbsp;&nbsp;1<br>
+      1&nbsp;&nbsp;2&nbsp;&nbsp;1<br>
+      1&nbsp;&nbsp;3&nbsp;&nbsp;3&nbsp;&nbsp;1<br>
+      1&nbsp;&nbsp;4&nbsp;&nbsp;6&nbsp;&nbsp;4&nbsp;&nbsp;1<br>
+      1&nbsp;&nbsp;5&nbsp;&nbsp;10&nbsp;&nbsp;10&nbsp;&nbsp;5&nbsp;&nbsp;1
+    </div>
+    <p>الصف الأول (اللي فيه 1 بس) هو معاملات <span class="m">(أ+ب)⁰</span>، والصف اللي بعده معاملات <span class="m">(أ+ب)¹</span>، وهكذا. يعني صف <span class="m">(أ+ب)⁴</span> هو <span class="m">1 ، 4 ، 6 ، 4 ، 1</span>.</p>
+    <div class="tip"><b>إمتى تستخدمه؟</b> لما ن يبقى صغير (لحد 5 أو 6) بيكون أسرع من حساب التوافيق. لو ن كبير، التوافيق أضمن وأسرع.</div>
+
+    <h2><span class="n">4</span> الحالتان الخاصتان (1 + س)ⁿ و (1 − س)ⁿ</h2>
+    <p>أشهر صورتين في الامتحان، والفرق بينهم علامة واحدة:</p>
+    <div class="law">
+      <div class="law-t">(1 + س)ⁿ</div>
+      <div class="law-f">(1 + س)<sup>ن</sup> = 1 + ن ق 1 س + ن ق 2 س² + ن ق 3 س³ + … + س<sup>ن</sup></div>
+      <div class="law-n">كل المعاملات موجبة، وأُسّ س بيزيد واحد في كل حد.</div>
+    </div>
+    <div class="law">
+      <div class="law-t">(1 − س)ⁿ</div>
+      <div class="law-f">(1 − س)<sup>ن</sup> = 1 − ن ق 1 س + ن ق 2 س² − ن ق 3 س³ + … + (−س)<sup>ن</sup></div>
+      <div class="law-n">نفس المعاملات بالظبط، بس الإشارات بتبقى متبادلة: موجب، سالب، موجب، سالب…</div>
+    </div>
+    <div class="tip"><b>حيلة مجموع المعاملات:</b> لو عايز مجموع معاملات مفكوك <span class="m">(أ + ب)<sup>ن</sup></span>، حط <span class="m">أ = 1</span> و <span class="m">ب = 1</span>. مثال: مجموع معاملات <span class="m">(س + 1)⁵</span> هو <span class="m">(1 + 1)⁵ = 32</span>. ولو حطيت <span class="m">أ = 1</span> و <span class="m">ب = −1</span> بتطلع الفرق بين مجموع المعاملات الموجبة والسالبة.</div>
+
+    <h2><span class="n">5</span> الحد العام</h2>
+    <p>أهم فكرة في الدرس كله، لأن عليها معظم أسئلة الامتحان. بدل ما تفك المفكوك كله، بتطلع الحد اللي إنت عايزه لوحده.</p>
+    <div class="law">
+      <div class="law-t">الحد العام في مفكوك (أ + ب)ⁿ</div>
+      <div class="law-f">ح<sub>ر+1</sub> = (ن ق ر) · أ<sup>ن−ر</sup> · ب<sup>ر</sup></div>
+      <div class="law-n">رتبة الحد = ر + 1، وقيمة ر في الحد ده هي اللي بتحدد قوة ب. الحد الأول ر = 0، فالرتبة 1.</div>
+      <div class="law-s"><b>ر</b> = رتبة الحد − 1 · <b>0 ≤ ر ≤ ن</b></div>
+    </div>
+    <div class="warn"><b>أشهر غلطة:</b> لو الحد الأول في القوس فيه معامل عددي زي <span class="m">(2س + ص)</span>، المعامل النهائي للحد مش <span class="m">ن ق ر</span> بس. لازم ترفع المعامل للأس كمان: <span class="m">2<sup>ن−ر</sup></span>. نفس الكلام لو الحد التاني فيه معامل.</div>
+
+    <h2><span class="n">6</span> أمثلة محلولة</h2>
+    <div class="example">
+      <div class="t">مثال 1: اكتب مفكوك (2س + ص)⁴</div>
+      <div class="steps">
+        ن = 4، فعدد الحدود 5 ومعاملاتها <span class="m">1 ، 4 ، 6 ، 4 ، 1</span>:<br>
+        <span class="m">(2س + ص)⁴ = (2س)⁴ + 4(2س)³ص + 6(2س)²ص² + 4(2س)ص³ + ص⁴</span><br>
+        نرفع كل معامل للأس بتاعه: <span class="m">(2س)⁴ = 16س⁴</span> · <span class="m">4 × 8 = 32</span> · <span class="m">6 × 4 = 24</span> · <span class="m">4 × 2 = 8</span><br>
+        <b>الناتج:</b> <span class="m">16س⁴ + 32س³ص + 24س²ص² + 8س ص³ + ص⁴</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 2: أوجد معامل س³ في مفكوك (س + 3)⁶</div>
+      <div class="steps">
+        الحد العام: <span class="m">ح<sub>ر+1</sub> = (6 ق ر) · س<sup>6−ر</sup> · 3<sup>ر</sup></span><br>
+        عايزين س³، يبقى <span class="m">6 − ر = 3</span> ومنها <span class="m">ر = 3</span><br>
+        المعامل = <span class="m">(6 ق 3) × 3³ = 20 × 27 = 540</span><br>
+        <b>الناتج:</b> معامل س³ = 540
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 3: اكتب الحد الخامس في مفكوك (س + 2)⁸</div>
+      <div class="steps">
+        الحد الخامس معناه <span class="m">ر + 1 = 5</span>، يبقى <span class="m">ر = 4</span><br>
+        <span class="m">ح₅ = (8 ق 4) · س<sup>8−4</sup> · 2⁴</span><br>
+        <span class="m">= 70 × س⁴ × 16 = 1120 س⁴</span><br>
+        <b>الناتج:</b> <span class="m">1120 س⁴</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 4: أوجد مجموع معاملات مفكوك (س + 2)⁶</div>
+      <div class="steps">
+        مجموع المعاملات بنجيبه بوضع <span class="m">س = 1</span> في الطرفين، لأن كده كل قوة س بتساوي 1 ويفضل المعامل لوحده<br>
+        <span class="m">(1 + 2)⁶ = 3⁶ = 729</span><br>
+        <b>الناتج:</b> 729
+      </div>
+    </div>
+
+    <h2><span class="n">7</span> جرّب بنفسك</h2>
+    <div class="try">
+      <b>1)</b> اكتب مفكوك <span class="m">(س + 3)³</span>. &nbsp; <b>الإجابة:</b> <span class="m">س³ + 9س² + 27س + 27</span><br>
+      <b>2)</b> أوجد معامل <span class="m">س⁴</span> في مفكوك <span class="m">(س + 1)⁷</span>. &nbsp; <b>الإجابة:</b> <span class="m">7 ق 3 = 35</span><br>
+      <b>3)</b> أوجد الحد الثالث في مفكوك <span class="m">(2س + 1)⁵</span>. &nbsp; <b>الإجابة:</b> <span class="m">(5 ق 2) × (2س)³ × 1 = 80س³</span>
+    </div>
+
+    <h2><span class="n">8</span> خلاصة الدرس</h2>
+    <div class="summary">
+      <b>خلاصة في 4 سطور</b>
+      <ul>
+        <li>عدد حدود مفكوك <span class="m">(أ+ب)ⁿ</span> هو <span class="m">ن + 1</span>، ومجموع أُسّي أ و ب في أي حد = ن.</li>
+        <li>معاملات المفكوك هي التوافيق <span class="m">ن ق ر</span>، ومثلث باسكال طريقة سريعة لكتابتها لما ن صغير.</li>
+        <li>الحد العام <span class="m">ح<sub>ر+1</sub> = (ن ق ر) أ<sup>ن−ر</sup> ب<sup>ر</sup></span>، ومنه تطلع أي حد أو أي معامل لوحده.</li>
+        <li>مجموع المعاملات = قيمة المفكوك عند <span class="m">أ = ب = 1</span>.</li>
+      </ul>
+    </div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الجبر والهندسة الفراغية، الوحدة الأولى (نظرية ذات الحدين)، الدرس ١-١.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "عدد حدود مفكوك (س + ص)⁹ يساوي:", "o": ["8", "9", "10", "11"], "c": 2, "e": "عدد الحدود = ن + 1 = 9 + 1 = 10 حدود.", "eq": "ن + 1 = 10"}, {"q": "معامل الحد الرابع في مفكوك (1 + س)⁶ يساوي:", "o": ["15", "20", "18", "6"], "c": 1, "e": "الحد الرابع معناه ر = 3، فالمعامل = 6 ق 3 = 20.", "eq": "6 ق 3 = 20"}, {"q": "الحد العام في مفكوك (أ + ب)ⁿ هو:", "o": ["ح(ر+1) = (ن ق ر) أ^ر ب^(ن−ر)", "ح(ر+1) = (ن ق ر) أ^(ن−ر) ب^ر", "ح(ر+1) = (ن ق ر) أ^ن ب^ر", "ح(ر+1) = (ن ق ر)"], "c": 1, "e": "أُسّ أ بيبقى ن − ر وأُسّ ب بيبقى ر، لأن أ بتنزل من ن لصفر و ب بتطلع من صفر لـ ن.", "eq": "ح(ر+1) = (ن ق ر) أ^(ن−ر) ب^ر"}, {"q": "مفكوك (2 + س)³ يساوي:", "o": ["8 + 12س + 6س² + س³", "8 + 6س + 12س² + س³", "6 + 12س + 6س² + س³", "8 + 4س + 2س² + س³"], "c": 0, "e": "نفك: (2)³ = 8، ثم 3 × 2² × س = 12س، ثم 3 × 2 × س² = 6س²، ثم س³. ركز إن المعامل 2 بيترفع للأس في كل حد.", "eq": "8 + 12س + 6س² + س³"}, {"q": "معامل س² في مفكوك (1 + 2س)⁵ يساوي:", "o": ["20", "40", "80", "10"], "c": 1, "e": "الحد العام: (5 ق ر)(2س)^ر، و عايزين س² يبقى ر = 2. المعامل = (5 ق 2) × 2² = 10 × 4 = 40. الغلطة الشائعة إنك تنسى ترفع الـ 2 للأس.", "eq": "(5 ق 2) × 4 = 40"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
