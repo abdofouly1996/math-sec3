@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>ضرب المتجهات | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">الجبر والهندسة الفراغية / الوحدة الثالثة / <b>الدرس 9</b></div>
+</header>
+<main class="container">
+  <h1>ضرب المتجهات</h1>
+  <p class="lesson-meta">الجبر والهندسة الفراغية · الهندسة والقياس في بعدين وتلاتة أبعاد · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson9.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+    <h2><span class="n">1</span> فيه نوعين من الضرب</h2>
+    <p>المتجهات ليها نوعين من الضرب، وكل واحد بيطلع نتيجة مختلفة: <b>الضرب القياسي</b> ناتجه عدد (قياسي)، و<b>الضرب الاتجاهي</b> ناتجه متجه. والاتنين بيتسألوا، فلازم تفرق بينهم من أول سطر في المسألة.</p>
+
+    <h2><span class="n">2</span> الضرب القياسي</h2>
+    <div class="law">
+      <div class="law-t">الضرب القياسي (النقطة)</div>
+      <div class="law-f">أ · ب = أ₁ب₁ + أ₂ب₂ + أ₃ب₃</div>
+      <div class="law-n">بتضرب المركبات المتناظرة وتجمع. الناتج عدد، مش متجه، وممكن يطلع سالب.</div>
+      <div class="law-s">وبالزاوية: <b>أ · ب = |أ| |ب| جتا θ</b></div>
+    </div>
+    <p>ومن القانون التاني بنطلع الزاوية بين أي متجهين:</p>
+    <div class="law">
+      <div class="law-f">جتا θ = (أ · ب) / (|أ| × |ب|)</div>
+      <div class="law-n">لو الناتج موجب يبقى الزاوية حادة، ولو سالب يبقى منفرجة، ولو صفر يبقى قائمة.</div>
+    </div>
+    <ul>
+      <li><b>شرط التعامد:</b> متجهين متعامدين لو وفقط لو <span class="m">أ · ب = 0</span>.</li>
+      <li><b>المركبة الجبرية</b> للمتجه أ في اتجاه المتجه ب = <span class="m">أ · (متجه وحدة في اتجاه ب)</span>.</li>
+      <li>الضرب القياسي إبدالي: <span class="m">أ · ب = ب · أ</span>.</li>
+    </ul>
+
+    <h2><span class="n">3</span> الضرب الاتجاهي</h2>
+    <div class="law">
+      <div class="law-t">الضرب الاتجاهي (الضرب التقاطعي)</div>
+      <div class="law-f">أ × ب = (أ₂ب₃ − أ₃ب₂ ، أ₃ب₁ − أ₁ب₃ ، أ₁ب₂ − أ₂ب₁)</div>
+      <div class="law-n">الناتج متجه عمودي على أ وعلى ب في نفس الوقت، وطوله = |أ||ب| جا θ.</div>
+      <div class="law-s"><b>|أ × ب| = |أ| |ب| جا θ</b> · <b>أ × أ = 0</b> · <b>أ × ب = − (ب × أ)</b></div>
+    </div>
+    <div class="warn"><b>الترتيب مهم:</b> الضرب الاتجاهي مش إبدالي. <span class="m">أ × ب = −(ب × أ)</span>، يعني لو عكست الترتيب الناتج بيتقلب في الاتجاه. و<b>شرط التوازي:</b> متجهين متوازيين لو <span class="m">أ × ب = 0</span> (المتجه الصفري).</div>
+
+    <h2><span class="n">4</span> المساحات</h2>
+    <ul>
+      <li><b>مساحة متوازي الأضلاع</b> اللي ضلعاه المتجهين أ و ب = <span class="m">|أ × ب|</span>.</li>
+      <li><b>مساحة المثلث</b> اللي ضلعاه أ و ب = <span class="m">½ |أ × ب|</span>.</li>
+    </ul>
+
+    <h2><span class="n">5</span> أمثلة محلولة</h2>
+    <div class="example">
+      <div class="t">مثال 1: إذا كان أ = (1 ، 2 ، 3) و ب = (4 ، 5 ، 6)، أوجد أ · ب</div>
+      <div class="steps">
+        <span class="m">أ · ب = (1)(4) + (2)(5) + (3)(6) = 4 + 10 + 18 = 32</span><br>
+        <b>الناتج:</b> 32
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 2: هل المتجهان (1 ، 2 ، 3) و (2 ، −1 ، 0) متعامدان؟</div>
+      <div class="steps">
+        <span class="m">أ · ب = (1)(2) + (2)(−1) + (3)(0) = 2 − 2 + 0 = 0</span><br>
+        <b>الناتج:</b> نعم، متعامدان، لأن الضرب القياسي صفر
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 3: أوجد أ × ب حيث أ = (1 ، 2 ، 3) و ب = (4 ، 5 ، 6)</div>
+      <div class="steps">
+        <span class="m">أ × ب = (2×6 − 3×5 ، 3×4 − 1×6 ، 1×5 − 2×4)</span><br>
+        <span class="m">= (12 − 15 ، 12 − 6 ، 5 − 8) = (−3 ، 6 ، −3)</span><br>
+        <b>الناتج:</b> <span class="m">(−3 ، 6 ، −3)</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 4: أوجد مساحة المثلث اللي ضلعاه أ = (1 ، 2 ، 3) و ب = (4 ، 5 ، 6)</div>
+      <div class="steps">
+        من المثال اللي فات: <span class="m">أ × ب = (−3 ، 6 ، −3)</span><br>
+        <span class="m">|أ × ب| = جذر(9 + 36 + 9) = جذر 54 = 3 جذر 6</span><br>
+        مساحة المثلث = نصف الطول = <span class="m">(3 جذر 6) / 2</span><br>
+        <b>الناتج:</b> <span class="m">1.5 جذر 6</span> وحدة مربعة تقريبًا
+      </div>
+    </div>
+
+    <h2><span class="n">6</span> جرّب بنفسك</h2>
+    <div class="try">
+      <b>1)</b> أوجد الزاوية بين (1 ، 0 ، 0) و (0 ، 1 ، 0). &nbsp; <b>الإجابة:</b> <span class="m">90°</span>، لأن الضرب القياسي صفر<br>
+      <b>2)</b> أوجد <span class="m">(1 ، 0 ، 0) × (0 ، 1 ، 0)</span>. &nbsp; <b>الإجابة:</b> <span class="m">(0 ، 0 ، 1)</span><br>
+      <b>3)</b> أوجد مساحة متوازي الأضلاع اللي ضلعاه (1 ، 0 ، 0) و (0 ، 1 ، 0). &nbsp; <b>الإجابة:</b> <span class="m">|(0،0،1)| = 1</span>
+    </div>
+
+    <h2><span class="n">7</span> خلاصة الدرس</h2>
+    <div class="summary">
+      <b>خلاصة في 4 سطور</b>
+      <ul>
+        <li>الضرب القياسي ناتجه عدد: <span class="m">أ·ب = أ₁ب₁ + أ₂ب₂ + أ₃ب₃</span>، ومنه الزاوية والتعامد.</li>
+        <li>التعامد لو <span class="m">أ·ب = 0</span>، والزاوية من <span class="m">جتا θ = (أ·ب)/(|أ||ب|)</span>.</li>
+        <li>الضرب الاتجاهي ناتجه متجه عمودي على الاتنين، وطوله <span class="m">|أ||ب| جا θ</span>.</li>
+        <li>التوازي لو <span class="m">أ×ب = 0</span>، ومساحة متوازي الأضلاع <span class="m">|أ×ب|</span> والمثلث نصفها.</li>
+      </ul>
+    </div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الجبر والهندسة الفراغية، الوحدة الثالثة (الهندسة والقياس في بعدين وثلاثة أبعاد)، الدرس ٣-٣.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "أ · ب حيث أ = (1 ، 2 ، 3) و ب = (4 ، 5 ، 6) يساوي:", "o": ["32", "28", "0", "(−3 ، 6 ، −3)"], "c": 0, "e": "4 + 10 + 18 = 32. لاحظ إن الضرب القياسي ناتجه عدد، والخيار (−3 ، 6 ، −3) هو ناتج الضرب الاتجاهي.", "eq": "4 + 10 + 18 = 32"}, {"q": "المتجهان (1 ، 2 ، 3) و (2 ، −1 ، 0):", "o": ["متعامدان", "متوازيان", "متساويان", "الزاوية بينهما 45°"], "c": 0, "e": "الضرب القياسي = 2 − 2 + 0 = 0، وبالتالي متعامدان.", "eq": "أ · ب = 0"}, {"q": "أ × ب حيث أ = (1 ، 2 ، 3) و ب = (4 ، 5 ، 6) يساوي:", "o": ["(−3 ، 6 ، −3)", "(3 ، −6 ، 3)", "(32)", "(−3 ، −6 ، −3)"], "c": 0, "e": "المركبة الأولى: 2×6 − 3×5 = −3، التانية: 3×4 − 1×6 = 6، التالتة: 1×5 − 2×4 = −3.", "eq": "(−3 ، 6 ، −3)"}, {"q": "مساحة متوازي الأضلاع اللي ضلعاه متجهان طول كل منهما 2 والزاوية بينهما 30° تساوي:", "o": ["2", "4", "1", "2 جذر 3"], "c": 0, "e": "المساحة = |أ||ب| جا θ = 2 × 2 × جا 30 = 4 × 0.5 = 2.", "eq": "4 × 0.5 = 2"}, {"q": "متجهان متوازيان يكون حاصل ضربهما الاتجاهي:", "o": ["المتجه الصفري", "متجه وحدة", "عدد صفر", "متجه عمودي عليهما"], "c": 0, "e": "الزاوية بينهما صفر أو 180، فـ جا θ = 0، وطول الضرب الاتجاهي = صفر، يعني المتجه الصفري. أما الضرب القياسي فمش صفر بالضرورة.", "eq": "جا 0 = 0"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
