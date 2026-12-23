@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>تطبيقات على القيم العظمى والصغرى | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">تطبيقات على القيم العظمى والصغرى / <b>الدرس 20</b></div>
+</header>
+<main class="container">
+  <h1>تطبيقات على القيم العظمى والصغرى</h1>
+  <p class="lesson-meta">تطبيقات التفاضل · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson20.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>الدرس ده هو اللي بيحوّل الرياضيات لمشكلة حقيقية: عندك سياج بطول معين وعايز أكبر مساحة، أو صندوق بحجم معين وعايز أقل كمية صاج. الحل كله قايم على القيم العظمى والصغرى، بس الحكاية في <b>كتابة الدالة</b>.</p>
+
+<div class="law">
+  <div class="law-t">خطوات حل مسألة تطبيقية</div>
+  <ol>
+    <li>حدد المطلوب: إيه اللي عايز تكبّره أو تصغّره (مساحة، حجم، تكلفة).</li>
+    <li>سمّ المتغيرات برموز، واكتب <b>دالة الهدف</b> بدلالتهم.</li>
+    <li>استخدم <b>القيد</b> المعطى في المسألة عشان تخلي الدالة في متغير واحد.</li>
+    <li>حدد مجال المتغير منطقيًا (الأطوال موجبة).</li>
+    <li>اشتق، ساوي بصفر، حل، واتأكد إنها عظمى أو صغرى باختبار ص″.</li>
+    <li>احسب القيمة المطلوبة، واكتب الوحدة.</li>
+  </ol>
+</div>
+
+<h3>مثال ١ — أكبر مساحة بسياج</h3>
+<p>محيط حقل مستطيل 40 متر. أوجد الأبعاد اللي بتدي أكبر مساحة.</p>
+<div class="step">
+  <p>نفرض البعدين س و ص، فالمحيط: <span class="m">2س + 2ص = 40</span> ← <span class="m">ص = 20 − س</span>.</p>
+  <p>دالة الهدف (المساحة): <span class="m">م = س ص = س(20 − س) = 20س − س<sup>2</sup></span>، والمجال <span class="m">0 &lt; س &lt; 20</span>.</p>
+  <p><span class="m">م′ = 20 − 2س = 0</span> ← <span class="m">س = 10</span>، ويبقى <span class="m">ص = 10</span>.</p>
+  <p>التحقق: <span class="m">م″ = −2 &lt; 0</span>، إذن قيمة عظمى. أكبر مساحة = <span class="m">10 × 10 = 100</span> متر مربع، والشكل مربع.</p>
+</div>
+
+<h3>مثال ٢ — أقل كمية صاج</h3>
+<p>صندوق مفتوح من أعلى، قاعدته مربعة، وحجمه 32 متر مكعب. أوجد الأبعاد اللي بتقلل مساحة السطح.</p>
+<div class="step">
+  <p>نفرض ضلع القاعدة س والارتفاع ع. الحجم: <span class="m">س<sup>2</sup>ع = 32</span> ← <span class="m">ع = 32 / س<sup>2</sup></span>.</p>
+  <p>مساحة السطح (قاعدة + أربع أوجه، ومفيش غطاء): <span class="m">م = س<sup>2</sup> + 4س ع = س<sup>2</sup> + 128/س</span>.</p>
+  <p><span class="m">م′ = 2س − 128/س<sup>2</sup> = 0</span> ← <span class="m">2س<sup>3</sup> = 128</span> ← <span class="m">س<sup>3</sup> = 64</span> ← <span class="m">س = 4</span>، ويبقى <span class="m">ع = 32/16 = 2</span>.</p>
+  <p>التحقق: <span class="m">م″ = 2 + 256/س<sup>3</sup> &gt; 0</span> عند س = 4، إذن قيمة صغرى. أقل مساحة = <span class="m">16 + 4×4×2 = 16 + 32 = 48</span> متر مربع.</p>
+</div>
+
+<h3>مثال ٣ — عددان</h3>
+<p>عددان مجموعهما 20. أوجد العددين اللي حاصل ضربهما أكبر ما يمكن.</p>
+<div class="step">
+  <p><span class="m">س + ص = 20</span> ← <span class="m">ص = 20 − س</span>، وحاصل الضرب <span class="m">ح = س(20 − س) = 20س − س<sup>2</sup></span>.</p>
+  <p><span class="m">ح′ = 20 − 2س = 0</span> ← <span class="m">س = 10</span> و <span class="m">ص = 10</span>، وأكبر حاصل ضرب = <span class="m">100</span>.</p>
+  <p>التحقق: <span class="m">ح″ = −2 &lt; 0</span> ← عظمى.</p>
+</div>
+
+<div class="warn">
+  <b>غلطات شائعة:</b> تنسى القيد فتشتق دالة في متغيرين، أو تنسى تستبعد القيم غير المنطقية (طول سالب)، أو تسيب الخطوة الأخيرة: <b>التحقق</b> من نوع القيمة، أو تنسى كتابة الوحدة في الإجابة.
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>اكتب دالة الهدف، وقلّلها لمتغير واحد بالقيد.</li>
+    <li>اشتق وساوي بصفر، وحدد المجال المنطقي.</li>
+    <li>اتأكد من النوع باختبار ص″، واكتب الوحدة.</li>
+    <li>في مسائل المساحة الكبيرة غالبًا الشكل الأمثل يكون مربع، وفي الصندوق المفتوح الارتفاع نصف ضلع القاعدة.</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات البحتة — التفاضل وتطبيقاته: تطبيقات على القيم العظمى والصغرى.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "محيط مستطيل 40 متر، أكبر مساحة ممكنة تساوي:", "o": ["100 متر مربع", "200 متر مربع", "400 متر مربع", "80 متر مربع"], "c": 0, "e": "ص = 20 − س، م = س(20 − س)، م′ = 20 − 2س = 0 ← س = 10، ص = 10، م = 100.", "eq": "م = س(20 − س)"}, {"q": "صندوق مفتوح من أعلى وقاعدته مربعة وحجمه 32، أقل مساحة سطح لما:", "o": ["س = 4 و ع = 2", "س = 2 و ع = 8", "س = 8 و ع = 0.5", "س = 4 و ع = 4"], "c": 0, "e": "م = س² + 128/س، م′ = 2س − 128/س² = 0 ← س³ = 64 ← س = 4، ع = 32/16 = 2.", "eq": "س³ = 64"}, {"q": "عددان مجموعهما 20، أكبر حاصل ضرب لهما:", "o": ["100", "96", "75", "120"], "c": 0, "e": "ح = س(20 − س)، ح′ = 20 − 2س = 0 ← س = 10، والحاصل 100.", "eq": "ح = 20س − س²"}, {"q": "في مسألة السياج، دالة الهدف اللي بنشتقها هي:", "o": ["المساحة بدلالة بعد واحد", "المحيط", "طول السياج", "الفرق بين البعدين"], "c": 0, "e": "القيد بيستخدم للتقليل لمتغير واحد، والدالة اللي بنشتقها هي المطلوب تحسينه: المساحة.", "eq": "م = س(20 − س)"}, {"q": "عشان نتأكد إن النقطة اللي لقيناها بتدي أكبر قيمة، نستخدم:", "o": ["المشتقة الثانية سالبة", "المشتقة الأولى موجبة", "المشتقة الثانية موجبة", "المشتقة الأولى بصفر بس"], "c": 0, "e": "ص″ &lt; 0 عند النقطة معناها قيمة عظمى، وده اختبار المشتقة الثانية.", "eq": "ص″ &lt; 0 ← عظمى"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
