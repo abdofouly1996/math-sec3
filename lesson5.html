@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>نظرية ديموافر | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">الجبر والهندسة الفراغية / الوحدة الثانية / <b>الدرس 5</b></div>
+</header>
+<main class="container">
+  <h1>نظرية ديموافر</h1>
+  <p class="lesson-meta">الجبر والهندسة الفراغية · الأعداد المركبة · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson5.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+    <h2><span class="n">1</span> الفكرة: الضرب في الصورة المثلثية</h2>
+    <p>في الدرس اللي فات عرفت إن في الضرب بنضرب المقاييس ونجمع السعات. لو كررت الضرب ده ن مرة، بتطلع نتيجة بسيطة جدًا، وهي <b>نظرية ديموافر</b>.</p>
+    <div class="law">
+      <div class="law-t">نظرية ديموافر (أس صحيح موجب)</div>
+      <div class="law-f">[ ل (جتا θ + ت جا θ) ]<sup>ن</sup> = ل<sup>ن</sup> (جتا ن θ + ت جا ن θ)</div>
+      <div class="law-n">المقياس بيترفع للأس، والسعة بتتضرب في الأس. مش محتاج تضرب القوس في نفسه ن مرة.</div>
+      <div class="law-s"><b>ل</b> المقياس · <b>θ</b> السعة · <b>ن</b> أس صحيح موجب</div>
+    </div>
+    <p>وبنفس المنطق في الصورة الأسية:</p>
+    <div class="law">
+      <div class="law-f">( ل هـ<sup>ت θ</sup> )<sup>ن</sup> = ل<sup>ن</sup> هـ<sup>ت ن θ</sup></div>
+      <div class="law-n">نفس القاعدة بالظبط، بس مكتوبة بالأس. ودي أسرع صورة في الحساب.</div>
+    </div>
+    <div class="tip"><b>استخدام مهم في المثلثات:</b> لو حطيت <span class="m">ل = 1</span> في النظرية، تطلع <span class="m">(جتا θ + ت جا θ)<sup>ن</sup> = جتا ن θ + ت جا ن θ</span>. العلاقة دي بتستخدم في استنتاج قوانين جا وجتا للزوايا المضاعفة والمتعددة، وفي الامتحان بتيجي في صورة: أوجد <span class="m">جتا 3θ</span> بدلالة <span class="m">جتا θ</span>.</div>
+
+    <h2><span class="n">2</span> الجذور: نظرية ديموافر بأس نسبي موجب</h2>
+    <p>لو عايز تحل معادلة زي <span class="m">ع<sup>ن</sup> = عدد مركب</span>، يعني تطلع الجذور النونية، فالنظرية بتتوسع:</p>
+    <div class="law">
+      <div class="law-t">الجذور النونية</div>
+      <div class="law-f">ع<sup>1/ن</sup> = ل<sup>1/ن</sup> [ جتا (θ + 2كπ)/ن + ت جا (θ + 2كπ)/ن ]</div>
+      <div class="law-n">بنضيف 2كπ للسعة لأن الزاوية بتلف دورة كاملة وترجع لنفس النقطة، وبنقسم على ن.</div>
+      <div class="law-s"><b>ك = 0 ، 1 ، 2 ، … ، ن − 1</b> · عدد الجذور = ن جذر مختلف</div>
+    </div>
+    <p>وفي الرسم، الجذور دي بتقسم الدائرة اللي مركزها نقطة الأصل ونصف قطرها <span class="m">ل<sup>1/ن</sup></span> لأقواس متساوية، وقياس كل قوس <span class="m">2π / ن</span>.</p>
+    <div class="warn"><b>غلطة شائعة:</b> تنسى إن عدد الجذور = ن، فتحسب جذر واحد وتسيب الباقي. وغلطة تانية: تنسى ترفع المقياس للأس في القوى. مثال: مقياس <span class="m">(1 + ت)⁸</span> هو <span class="m">(√2)⁸ = 16</span>، مش <span class="m">√2</span>.</div>
+
+    <h2><span class="n">3</span> أمثلة محلولة</h2>
+    <div class="example">
+      <div class="t">مثال 1: أوجد (1 + ت)⁸ في أبسط صورة</div>
+      <div class="steps">
+        نكتب العدد على الصورة المثلثية: <span class="m">ل = جذر(1 + 1) = √2</span>، والسعة <span class="m">45°</span> (الربع الأول)<br>
+        من ديموافر: <span class="m">(√2)⁸ (جتا 8×45° + ت جا 8×45°)</span><br>
+        <span class="m">(√2)⁸ = 16</span> و <span class="m">8 × 45° = 360°</span><br>
+        <span class="m">= 16 (جتا 360° + ت جا 360°) = 16 (1 + 0) = 16</span><br>
+        <b>الناتج:</b> 16 (عدد حقيقي)
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 2: أوجد (√3 + ت)⁶ في أبسط صورة</div>
+      <div class="steps">
+        <span class="m">ل = جذر(3 + 1) = 2</span>، و <span class="m">ظا θ = 1/√3</span>، يبقى <span class="m">θ = 30°</span><br>
+        <span class="m">(2)⁶ (جتا 6×30° + ت جا 6×30°) = 64 (جتا 180° + ت جا 180°)</span><br>
+        <span class="m">= 64 (−1 + 0) = −64</span><br>
+        <b>الناتج:</b> −64
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 3: أوجد الجذور التكعيبية للعدد 8</div>
+      <div class="steps">
+        نكتب 8 على الصورة المثلثية: <span class="m">8 = 8 (جتا 0° + ت جا 0°)</span>، يعني <span class="m">ل = 8</span> و <span class="m">θ = 0</span><br>
+        المقياس الجديد: <span class="m">8<sup>1/3</sup> = 2</span>، والسعة: <span class="m">(0 + 360°ك) / 3 = 120°ك</span><br>
+        <span class="m">ك = 0</span>: <span class="m">2 (جتا 0° + ت جا 0°) = 2</span><br>
+        <span class="m">ك = 1</span>: <span class="m">2 (جتا 120° + ت جا 120°) = −1 + ت√3</span><br>
+        <span class="m">ك = 2</span>: <span class="m">2 (جتا 240° + ت جا 240°) = −1 − ت√3</span><br>
+        <b>الناتج:</b> 2 ، −1 + ت√3 ، −1 − ت√3
+      </div>
+    </div>
+
+    <h2><span class="n">4</span> جرّب بنفسك</h2>
+    <div class="try">
+      <b>1)</b> أوجد <span class="m">(1 − ت)⁴</span>. &nbsp; <b>الإجابة:</b> المقياس <span class="m">(√2)⁴ = 4</span>، والسعة <span class="m">4 × 315° = 1260° = 180°</span>، يبقى <span class="m">4(−1) = −4</span><br>
+      <b>2)</b> أوجد مقياس <span class="m">(1 + ت)¹⁰</span>. &nbsp; <b>الإجابة:</b> <span class="m">(√2)¹⁰ = 32</span><br>
+      <b>3)</b> أوجد الجذور التربيعية للعدد <span class="m">−1</span>. &nbsp; <b>الإجابة:</b> <span class="m">ت</span> و <span class="m">−ت</span> (المقياس 1، والسعات 90° و 270°)
+    </div>
+
+    <h2><span class="n">5</span> خلاصة الدرس</h2>
+    <div class="summary">
+      <b>خلاصة في 4 سطور</b>
+      <ul>
+        <li>ديموافر: <span class="m">[ل(جتا θ + ت جا θ)]<sup>ن</sup> = ل<sup>ن</sup>(جتا نθ + ت جا نθ)</span> — المقياس للأس والسعة مضروبة في الأس.</li>
+        <li>في الصورة الأسية: <span class="m">(ل هـ<sup>تθ</sup>)<sup>ن</sup> = ل<sup>ن</sup> هـ<sup>ت ن θ</sup></span>.</li>
+        <li>الجذور النونية: <span class="m">ل<sup>1/ن</sup>[جتا (θ + 2كπ)/ن + ت جا (θ + 2كπ)/ن]</span>، وعددها ن جذر.</li>
+        <li>الزوايا في الجذور بتتوزع بالتساوي على الدائرة بفرق <span class="m">2π/ن</span>.</li>
+      </ul>
+    </div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الجبر والهندسة الفراغية، الوحدة الثانية (الأعداد المركبة)، الدرس ٢-٢.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "من نظرية ديموافر، [ل(جتا θ + ت جا θ)]ⁿ يساوي:", "o": ["لⁿ(جتا نθ + ت جا نθ)", "ل(جتا نθ + ت جا نθ)", "لⁿ(جتا θ + ت جا θ)", "ن ل (جتا θ + ت جا θ)"], "c": 0, "e": "المقياس بيترفع للأس ن، والسعة بتتضرب في ن. الاتنين مع بعض، مش واحد بس.", "eq": "لⁿ(جتا نθ + ت جا نθ)"}, {"q": "(1 + ت)⁸ يساوي:", "o": ["16", "8", "−16", "16ت"], "c": 0, "e": "المقياس √2 وسعته 45°. (√2)⁸ = 16، والسعة 8 × 45 = 360°، وجتا 360 = 1، جا 360 = 0. يبقى الناتج 16.", "eq": "16(جتا 360 + ت جا 360) = 16"}, {"q": "(√3 + ت)⁶ يساوي:", "o": ["−64", "64", "−32", "32"], "c": 0, "e": "المقياس 2 والسعة 30°. 2⁶ = 64، والسعة 6 × 30 = 180°، وجتا 180 = −1. يبقى الناتج −64.", "eq": "64(جتا 180 + ت جا 180) = −64"}, {"q": "مقياس (1 + ت)¹⁰ يساوي:", "o": ["32", "10", "16", "√2"], "c": 0, "e": "مقياس (1+ت) هو √2، ومقياس القوة = (√2)¹⁰ = 2⁵ = 32. مقياس القوة هو مقياس العدد مرفوع للأس.", "eq": "(√2)¹⁰ = 32"}, {"q": "عدد الجذور التكعيبية لأي عدد مركب غير صفري يساوي:", "o": ["3", "1", "2", "6"], "c": 0, "e": "عدد الجذور النونية = ن، وبتتوزع على الدائرة بفرق 2π/ن. للجذر التكعيبي: 3 جذور بفرق 120°.", "eq": "ك = 0 ، 1 ، 2"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
