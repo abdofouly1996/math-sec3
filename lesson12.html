@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>متطلبات قبلية في التفاضل والتكامل | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">التفاضل والتكامل / متطلبات قبلية / <b>الدرس 12</b></div>
+</header>
+<main class="container">
+  <h1>متطلبات قبلية في التفاضل والتكامل</h1>
+  <p class="lesson-meta">التفاضل والتكامل · متطلبات قبلية · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson12.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+    <h2><span class="n">1</span> ليه الدرس ده؟</h2>
+    <p>القسم ده في الكتاب مش درس جديد، ده تجميع للقواعد اللي إنت أخدتها قبل كده، واللي كل وحدات التفاضل والتكامل مبنية عليها. ناس كتير بتعديه بسرعة وتقف بعد كده في أول مسألة اشتقاق ضمني. فالدرس ده مراجعة مركزة: القواعد، وأمثلة سريعة، وأخطاء شائعة.</p>
+
+    <h2><span class="n">2</span> قواعد الاشتقاق</h2>
+    <table class="units">
+      <tr><th>الدالة</th><th>المشتقة</th></tr>
+      <tr><td>عدد ثابت ك</td><td class="m">0</td></tr>
+      <tr><td><span class="m">س<sup>ن</sup></span></td><td class="m">ن س^(ن−1)</td></tr>
+      <tr><td><span class="m">ك د(س)</span></td><td class="m">ك د′(س)</td></tr>
+      <tr><td><span class="m">د₁ ± د₂</span></td><td class="m">د₁′ ± د₂′</td></tr>
+      <tr><td><span class="m">جا س</span></td><td class="m">جتا س</td></tr>
+      <tr><td><span class="m">جتا س</span></td><td class="m">− جا س</td></tr>
+      <tr><td><span class="m">ظا س</span></td><td class="m">قا² س</td></tr>
+    </table>
+    <div class="law">
+      <div class="law-t">قاعدة الضرب</div>
+      <div class="law-f">(د₁ د₂)′ = د₁′ د₂ + د₁ د₂′</div>
+      <div class="law-n">اشتق الأول × التاني زي ما هو، زائد الأول زي ما هو × مشتقة التاني.</div>
+    </div>
+    <div class="law">
+      <div class="law-t">قاعدة القسمة</div>
+      <div class="law-f">(د₁ / د₂)′ = (د₁′ د₂ − د₁ د₂′) / د₂²</div>
+      <div class="law-n">البسط: مشتقة الأول × التاني ناقص الأول × مشتقة التاني. والمقام: مربع المقام. وترتيب الطرح مهم.</div>
+    </div>
+    <div class="law">
+      <div class="law-t">قاعدة السلسلة</div>
+      <div class="law-f">[د(ص)]′ = د′(ص) × ص′</div>
+      <div class="law-n">لو الدالة جوه دالة، بتشتق الخارجية الأول وتضربها في مشتقة الداخلية. القاعدة دي هي اللي بتبني عليها الاشتقاق الضمني والبارامتري.</div>
+    </div>
+
+    <h2><span class="n">3</span> التكامل: عكس الاشتقاق</h2>
+    <p>التكامل هو عملية عكسية للاشتقاق. لو اشتققت دالة ورجعت تكامل الناتج، بترجع للدالة الأصلية بفرق ثابت.</p>
+    <table class="units">
+      <tr><th>التكامل</th><th>الناتج</th></tr>
+      <tr><td><span class="m">∫ س<sup>ن</sup> دس</span></td><td class="m">س^(ن+1)/(ن+1) + ث</td></tr>
+      <tr><td><span class="m">∫ جتا س دس</span></td><td class="m">جا س + ث</td></tr>
+      <tr><td><span class="m">∫ جا س دس</span></td><td class="m">− جتا س + ث</td></tr>
+      <tr><td><span class="m">∫ ك دس</span></td><td class="m">ك س + ث</td></tr>
+    </table>
+    <div class="warn"><b>شرط مهم:</b> القانون <span class="m">∫ سⁿ دس = س^(ن+1)/(ن+1)</span> مش شغال لما <span class="m">ن = −1</span>، لأن المقام بيبقى صفر. والحالة دي ليها قانون تاني بيتدرس في درس تكامل الدوال الأسية واللوغاريتمية.</div>
+
+    <h2><span class="n">4</span> أمثلة سريعة</h2>
+    <div class="example">
+      <div class="t">مثال 1: اشتق د(س) = 3س⁴ − 2س + 7</div>
+      <div class="steps">
+        <span class="m">د′(س) = 3 × 4س³ − 2 × 1 + 0 = 12س³ − 2</span><br>
+        <b>ملاحظة:</b> مشتقة العدد الثابت صفر دايمًا
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 2: اشتق د(س) = (س² + 1)(س + 3)</div>
+      <div class="steps">
+        بقاعدة الضرب: <span class="m">(2س)(س + 3) + (س² + 1)(1)</span><br>
+        <span class="m">= 2س² + 6س + س² + 1 = 3س² + 6س + 1</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 3: اشتق د(س) = (2س + 1)⁵</div>
+      <div class="steps">
+        بقاعدة السلسلة: <span class="m">5(2س + 1)⁴ × 2 = 10(2س + 1)⁴</span><br>
+        <b>خد بالك:</b> مضروب في مشتقة الداخلية اللي هي 2
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 4: أوجد ∫ (3س² + 2) دس</div>
+      <div class="steps">
+        <span class="m">∫ 3س² دس = 3 × س³/3 = س³</span> و <span class="m">∫ 2 دس = 2س</span><br>
+        <b>الناتج:</b> <span class="m">س³ + 2س + ث</span>
+      </div>
+    </div>
+
+    <h2><span class="n">5</span> جرّب بنفسك</h2>
+    <div class="try">
+      <b>1)</b> اشتق <span class="m">5س³ − 4س</span>. &nbsp; <b>الإجابة:</b> <span class="m">15س² − 4</span><br>
+      <b>2)</b> اشتق <span class="m">(3س − 1)⁴</span>. &nbsp; <b>الإجابة:</b> <span class="m">12(3س − 1)³</span><br>
+      <b>3)</b> أوجد <span class="m">∫ (س³ + 1) دس</span>. &nbsp; <b>الإجابة:</b> <span class="m">س⁴/4 + س + ث</span>
+    </div>
+
+    <h2><span class="n">6</span> خلاصة الدرس</h2>
+    <div class="summary">
+      <b>خلاصة في 4 سطور</b>
+      <ul>
+        <li>مشتقة <span class="m">سⁿ</span> هي <span class="m">ن س^(ن−1)</span>، ومشتقة الثابت صفر.</li>
+        <li>الضرب والقسمة والسلسلة: التلاتة لازم يكونوا محفوظين بالترتيب.</li>
+        <li>التكامل عكس الاشتقاق، وبعد الناتج بنكتب <span class="m">+ ث</span>.</li>
+        <li>قانون <span class="m">∫ سⁿ</span> مش شغال عند <span class="m">ن = −1</span>.</li>
+      </ul>
+    </div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — التفاضل والتكامل، القسم التمهيدي (متطلبات قبلية في التفاضل والتكامل).<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "مشتقة الدالة 3س⁴ − 2س + 7 هي:", "o": ["12س³ − 2", "12س³ − 2س", "4س³ − 2", "12س⁴ − 2"], "c": 0, "e": "مشتقة 3س⁴ هي 12س³، ومشتقة −2س هي −2، ومشتقة 7 صفر.", "eq": "12س³ − 2"}, {"q": "مشتقة (2س + 1)⁵ هي:", "o": ["10(2س + 1)⁴", "5(2س + 1)⁴", "10(2س + 1)⁵", "2(2س + 1)⁴"], "c": 0, "e": "بقاعدة السلسلة: 5(2س+1)⁴ × مشتقة الداخلية (2) = 10(2س+1)⁴. نسيان الضرب في 2 أشهر غلطة.", "eq": "5 × 2 = 10"}, {"q": "مشتقة (س² + 1)(س + 3) هي:", "o": ["3س² + 6س + 1", "2س", "3س² + 1", "2س + 1"], "c": 0, "e": "بقاعدة الضرب: (2س)(س+3) + (س²+1)(1) = 2س² + 6س + س² + 1 = 3س² + 6س + 1.", "eq": "د₁′د₂ + د₁د₂′"}, {"q": "∫ (3س² + 2) دس يساوي:", "o": ["س³ + 2س + ث", "6س + ث", "3س³ + 2س + ث", "س³ + ث"], "c": 0, "e": "∫3س² دس = س³، و ∫2 دس = 2س، ونضيف ثابت التكامل ث.", "eq": "س³ + 2س + ث"}, {"q": "مشتقة جا س هي:", "o": ["جتا س", "− جتا س", "− جا س", "قا² س"], "c": 0, "e": "مشتقة جا س = جتا س، ومشتقة جتا س = − جا س. خد بالك من الإشارة، لأنها بتتبدل.", "eq": "(جا س)′ = جتا س"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
