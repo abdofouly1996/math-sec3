@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>الاشتقاق الضمني والبارامتري | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">التفاضل والتكامل / الوحدة الأولى / <b>الدرس 13</b></div>
+</header>
+<main class="container">
+  <h1>الاشتقاق الضمني والبارامتري</h1>
+  <p class="lesson-meta">التفاضل والتكامل · الاشتقاق وتطبيقاته · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson13.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+    <h2><span class="n">1</span> إمتى نحتاج الاشتقاق الضمني؟</h2>
+    <p>لحد دلوقتي كنا بنشتق دالة مكتوبة على الصورة <span class="m">ص = د(س)</span>، يعني ص معمولة لس لوحدها. لكن فيه معادلات زي <span class="m">س² + ص² = 25</span>، ص فيها متشابكة مع س، ومش سهل (وأحيانًا مستحيل) تعملها ص = … في س. هنا بنشتق الطرفين زي ما هما بالنسبة لس، وبنعتبر ص دالة في س.</p>
+    <div class="law">
+      <div class="law-t">الفكرة</div>
+      <div class="law-f">نشتق الطرفين بالنسبة لس، ونعامل ص كدالة في س</div>
+      <div class="law-n">فمشتقة ص بتبقى ص′، ومشتقة أي دالة فيها ص بتبقى مشتقتها × ص′ (قاعدة السلسلة). وبعدين نجمع حدود ص′ في ناحية ونحل.</div>
+    </div>
+    <div class="tip"><b>القاعدة الحاكمة:</b> كل مرة تشتق حاجة فيها ص، اضرب في <span class="m">ص′</span>. يعني مشتقة <span class="m">ص²</span> هي <span class="m">2ص ص′</span>، ومشتقة <span class="m">ص³</span> هي <span class="m">3ص² ص′</span>، ومشتقة <span class="m">جا ص</span> هي <span class="m">جتا ص × ص′</span>.</div>
+
+    <h2><span class="n">2</span> خطوات الحل الضمني</h2>
+    <ul>
+      <li><b>1)</b> اشتق الطرفين بالنسبة لس، وطبق قاعدة الضرب لو فيه حاصل ضرب زي <span class="m">س ص</span>.</li>
+      <li><b>2)</b> انقل كل الحدود اللي فيها <span class="m">ص′</span> في ناحية، والباقي في الناحية التانية.</li>
+      <li><b>3)</b> خد <span class="m">ص′</span> عامل مشترك.</li>
+      <li><b>4)</b> اقسم على معاملها.</li>
+    </ul>
+
+    <h2><span class="n">3</span> الاشتقاق البارامتري</h2>
+    <p>أحيانًا س وص الاتنين معرّفين بدلالة متغير تالت، زي <span class="m">س = د(ت)</span> و <span class="m">ص = هـ(ت)</span>. هنا بنشتق الاتنين بالنسبة لـ ت، وبعدين نقسم:</p>
+    <div class="law">
+      <div class="law-t">المشتقة البارامترية</div>
+      <div class="law-f">دص/دس = (دص/دت) ÷ (دس/دت)</div>
+      <div class="law-n">بشرط إن دس/دت ≠ 0. يعني مشتقة ص بالنسبة لـ ت، على مشتقة س بالنسبة لـ ت.</div>
+      <div class="law-s"><b>ت</b> البارامتر · <b>دص/دت</b> مشتقة ص بالنسبة لت</div>
+    </div>
+
+    <h2><span class="n">4</span> أمثلة محلولة</h2>
+    <div class="example">
+      <div class="t">مثال 1: أوجد ص′ من المعادلة س² + ص² = 25</div>
+      <div class="steps">
+        نشتق الطرفين بالنسبة لس: <span class="m">2س + 2ص ص′ = 0</span><br>
+        <span class="m">2ص ص′ = −2س</span><br>
+        <span class="m">ص′ = −س / ص</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 2: أوجد ص′ من المعادلة س² + س ص + ص² = 7</div>
+      <div class="steps">
+        نشتق: <span class="m">2س + (ص + س ص′) + 2ص ص′ = 0</span><br>
+        نجمع حدود ص′: <span class="m">ص′(س + 2ص) = −(2س + ص)</span><br>
+        <span class="m">ص′ = −(2س + ص) / (س + 2ص)</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 3: إذا كان س = ت² و ص = ت³، أوجد دص/دس</div>
+      <div class="steps">
+        <span class="m">دس/دت = 2ت</span> و <span class="m">دص/دت = 3ت²</span><br>
+        <span class="m">دص/دس = 3ت² / 2ت = 3ت/2</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 4: إذا كان س = 2 جا ت و ص = 2 جتا ت، أوجد دص/دس</div>
+      <div class="steps">
+        <span class="m">دس/دت = 2 جتا ت</span> و <span class="m">دص/دت = −2 جا ت</span><br>
+        <span class="m">دص/دس = (−2 جا ت) / (2 جتا ت) = − ظا ت</span>
+      </div>
+    </div>
+
+    <h2><span class="n">5</span> جرّب بنفسك</h2>
+    <div class="try">
+      <b>1)</b> أوجد ص′ من <span class="m">س³ + ص³ = 6</span>. &nbsp; <b>الإجابة:</b> <span class="m">ص′ = −س²/ص²</span><br>
+      <b>2)</b> إذا كان <span class="m">س = ت + 1</span> و <span class="m">ص = ت²</span>، أوجد دص/دس. &nbsp; <b>الإجابة:</b> <span class="m">2ت</span><br>
+      <b>3)</b> مشتقة <span class="m">ص²</span> بالنسبة لس في الاشتقاق الضمني هي: &nbsp; <b>الإجابة:</b> <span class="m">2ص ص′</span>
+    </div>
+
+    <h2><span class="n">6</span> خلاصة الدرس</h2>
+    <div class="summary">
+      <b>خلاصة في 4 سطور</b>
+      <ul>
+        <li>في الضمني: اشتق الطرفين بالنسبة لس، وكل مشتقة فيها ص تتضرب في ص′.</li>
+        <li>اجمع حدود ص′ في ناحية، وخذها عامل مشترك، واقسم.</li>
+        <li>في البارامتري: <span class="m">دص/دس = (دص/دت) ÷ (دس/دت)</span>.</li>
+        <li>الشرط: <span class="m">دس/دت ≠ 0</span>، وإلا المشتقة مش معرّفة عند النقطة دي.</li>
+      </ul>
+    </div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — التفاضل والتكامل، الوحدة الأولى (الاشتقاق وتطبيقاته)، الدرس ١-١.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "إذا كان س² + ص² = 25 فإن ص′ يساوي:", "o": ["−س/ص", "س/ص", "−س/25", "−ص/س"], "c": 0, "e": "باشتقاق الطرفين: 2س + 2ص ص′ = 0، يعني ص′ = −س/ص.", "eq": "ص′ = −س/ص"}, {"q": "مشتقة ص² بالنسبة لس في الاشتقاق الضمني هي:", "o": ["2ص ص′", "2ص", "2ص′", "ص²"], "c": 0, "e": "لأن ص دالة في س، فنطبق قاعدة السلسلة: 2ص × ص′.", "eq": "2ص ص′"}, {"q": "إذا كان س = ت² و ص = ت³ فإن دص/دس يساوي:", "o": ["3ت/2", "2ت/3", "3ت²/2", "2/3ت"], "c": 0, "e": "دص/دت = 3ت²، ودس/دت = 2ت، فالقسمة تعطي 3ت/2.", "eq": "3ت² ÷ 2ت = 3ت/2"}, {"q": "إذا كان س = 2 جا ت و ص = 2 جتا ت فإن دص/دس يساوي:", "o": ["− ظا ت", "ظا ت", "− ظتا ت", "−1"], "c": 0, "e": "دص/دت = −2 جا ت، ودس/دت = 2 جتا ت، والقسمة تعطي −ظا ت.", "eq": "−2جا ت ÷ 2جتا ت = −ظا ت"}, {"q": "من المعادلة س³ + ص³ = 6 فإن ص′ يساوي:", "o": ["−س²/ص²", "−س/ص", "س²/ص²", "−3س²/3ص"], "c": 0, "e": "3س² + 3ص² ص′ = 0، يعني ص′ = −3س²/3ص² = −س²/ص².", "eq": "ص′ = −س²/ص²"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
