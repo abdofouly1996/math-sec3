@@ -28,11 +28,11 @@ LESSON = {
     <p>أغلب الغلط في الدرس ده مش في التوافيق، هو في حساب قوة س. خد الحالات دي:</p>
     <table class="units">
       <tr><th>الشكل</th><th>قوة س في الحد العام</th></tr>
-      <tr><td>القوس <span class="m">(س + 2)<sup>ن</sup></span></td><td class="ltr">ن − ر</td></tr>
-      <tr><td>القوس <span class="m">(2س + 3)<sup>ن</sup></span></td><td class="ltr">ن − ر</td></tr>
-      <tr><td>القوس <span class="m">(س² + 2)<sup>ن</sup></span></td><td class="ltr">2(ن − ر)</td></tr>
-      <tr><td>القوس <span class="m">(س² − 1/س)<sup>ن</sup></span></td><td class="ltr">2(ن − ر) − ر = 2ن − 3ر</td></tr>
-      <tr><td>القوس <span class="m">(1/س + س)<sup>ن</sup></span></td><td class="ltr">−ر + (ن − ر) = ن − 2ر</td></tr>
+      <tr><td>القوس <span class="m">(س + 2)<sup>ن</sup></span></td><td class="m">ن − ر</td></tr>
+      <tr><td>القوس <span class="m">(2س + 3)<sup>ن</sup></span></td><td class="m">ن − ر</td></tr>
+      <tr><td>القوس <span class="m">(س² + 2)<sup>ن</sup></span></td><td class="m">2(ن − ر)</td></tr>
+      <tr><td>القوس <span class="m">(س² − 1/س)<sup>ن</sup></span></td><td class="m">2(ن − ر) − ر = 2ن − 3ر</td></tr>
+      <tr><td>القوس <span class="m">(1/س + س)<sup>ن</sup></span></td><td class="m">−ر + (ن − ر) = ن − 2ر</td></tr>
     </table>
     <div class="warn"><b>خد بالك:</b> <span class="m">1/س</span> معناها <span class="m">س<sup>−1</sup></span>، فقوتها سالبة. لو نسيت السالب ده، هتطلع ر غلط والحد كله يبقى غلط. والمعاملات العددية زي 2 أو 3 مش بتأثر على قوة س، لكنها بتأثر على المعامل النهائي، فمتفوّتهاش.</div>
 
