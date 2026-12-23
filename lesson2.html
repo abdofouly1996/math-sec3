@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>إيجاد الحد المشتمل على س^ك من مفكوك ذات الحدين | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">الجبر والهندسة الفراغية / الوحدة الأولى / <b>الدرس 2</b></div>
+</header>
+<main class="container">
+  <h1>إيجاد الحد المشتمل على س^ك من مفكوك ذات الحدين</h1>
+  <p class="lesson-meta">الجبر والهندسة الفراغية · نظرية ذات الحدين · 5 أسئلة · صوت ≈5 دقايق</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson2.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+    <h2><span class="n">1</span> الفكرة: مش هتفك المفكوك كله</h2>
+    <p>في الدرس اللي فات عرفت الحد العام. الدرس ده كله مبني عليه: بدل ما تفك المفكوك وتدوّر على الحد اللي فيه <span class="m">س⁴</span> أو اللي مفيهوش س خالص، بتستخدم الحد العام مرة واحدة وتطلع الحد ده على طول.</p>
+    <div class="law">
+      <div class="law-t">الحد العام (تذكير)</div>
+      <div class="law-f">ح<sub>ر+1</sub> = (ن ق ر) · أ<sup>ن−ر</sup> · ب<sup>ر</sup></div>
+      <div class="law-n">لو عوّضت في الحد ده بقيم أ و ب، هتلاقي في كل حد قوة لـ س. اللي إحنا عايزينه إن قوة س دي تساوي الرقم المطلوب.</div>
+    </div>
+    <p>الخطوات ثابتة في كل مسألة من النوع ده، وهي أربع خطوات:</p>
+    <ul>
+      <li><b>1)</b> اكتب الحد العام <span class="m">ح<sub>ر+1</sub></span> وعوّض فيه مكان أ و ب من القوس اللي عندك.</li>
+      <li><b>2)</b> جمّع قوة س في الحد كله في أُس واحد (لو س في البسط وفي المقام، الأُس في المقام بيتحول لسالب وبيتجمع).</li>
+      <li><b>3)</b> ساوي أُس س بالرقم المطلوب (أو بصفر لو المطلوب الحد الخالي من س) وحل المعادلة في ر.</li>
+      <li><b>4)</b> عوّض بقيمة ر في الحد العام، وطلع الحد أو المعامل.</li>
+    </ul>
+
+    <h2><span class="n">2</span> قوة س اللي بتطلع من الحد العام</h2>
+    <p>أغلب الغلط في الدرس ده مش في التوافيق، هو في حساب قوة س. خد الحالات دي:</p>
+    <table class="units">
+      <tr><th>الشكل</th><th>قوة س في الحد العام</th></tr>
+      <tr><td>القوس <span class="m">(س + 2)<sup>ن</sup></span></td><td class="ltr">ن − ر</td></tr>
+      <tr><td>القوس <span class="m">(2س + 3)<sup>ن</sup></span></td><td class="ltr">ن − ر</td></tr>
+      <tr><td>القوس <span class="m">(س² + 2)<sup>ن</sup></span></td><td class="ltr">2(ن − ر)</td></tr>
+      <tr><td>القوس <span class="m">(س² − 1/س)<sup>ن</sup></span></td><td class="ltr">2(ن − ر) − ر = 2ن − 3ر</td></tr>
+      <tr><td>القوس <span class="m">(1/س + س)<sup>ن</sup></span></td><td class="ltr">−ر + (ن − ر) = ن − 2ر</td></tr>
+    </table>
+    <div class="warn"><b>خد بالك:</b> <span class="m">1/س</span> معناها <span class="m">س<sup>−1</sup></span>، فقوتها سالبة. لو نسيت السالب ده، هتطلع ر غلط والحد كله يبقى غلط. والمعاملات العددية زي 2 أو 3 مش بتأثر على قوة س، لكنها بتأثر على المعامل النهائي، فمتفوّتهاش.</div>
+
+    <h2><span class="n">3</span> الحد الخالي من س</h2>
+    <p>الحد الخالي من س معناه الحد اللي فيه س مرفوعة لأُس صفر، يعني س مش موجودة فيه. فبتعمل نفس الخطوات، بس بتساوي قوة س بـ <b>صفر</b>.</p>
+    <div class="tip"><b>ملاحظة:</b> لو الحل طلع ر رقم سالب أو أكبر من ن، يبقى مفيش حد بالشكل ده في المفكوك. ده بيحصل فعلًا في بعض الأسئلة، والإجابة الصح إنك تقول: لا يوجد.</div>
+
+    <h2><span class="n">4</span> أمثلة محلولة</h2>
+    <div class="example">
+      <div class="t">مثال 1: أوجد الحد المشتمل على س⁴ في مفكوك (س + 2)⁷</div>
+      <div class="steps">
+        الحد العام: <span class="m">ح<sub>ر+1</sub> = (7 ق ر) · س<sup>7−ر</sup> · 2<sup>ر</sup></span><br>
+        عايزين س⁴، يبقى <span class="m">7 − ر = 4</span>، ومنها <span class="m">ر = 3</span><br>
+        <span class="m">ح₄ = (7 ق 3) × س⁴ × 2³ = 35 × 8 × س⁴ = 280 س⁴</span><br>
+        <b>الناتج:</b> <span class="m">280 س⁴</span>
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 2: أوجد الحد الخالي من س في مفكوك (س² − 1/س)⁹</div>
+      <div class="steps">
+        الحد العام: <span class="m">ح<sub>ر+1</sub> = (9 ق ر) · (س²)<sup>9−ر</sup> · (−1/س)<sup>ر</sup></span><br>
+        نجمّع قوة س: <span class="m">2(9 − ر) − ر = 18 − 3ر</span><br>
+        خالي من س يعني <span class="m">18 − 3ر = 0</span>، ومنها <span class="m">ر = 6</span><br>
+        <span class="m">ح₇ = (9 ق 6) × (−1)⁶ = 84 × 1 = 84</span><br>
+        <b>الناتج:</b> 84
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 3: أوجد معامل س³ في مفكوك (2س + 3)⁶</div>
+      <div class="steps">
+        الحد العام: <span class="m">ح<sub>ر+1</sub> = (6 ق ر) · (2س)<sup>6−ر</sup> · 3<sup>ر</sup></span><br>
+        قوة س هي <span class="m">6 − ر</span>، وعايزينها 3، يبقى <span class="m">ر = 3</span><br>
+        المعامل = <span class="m">(6 ق 3) × 2³ × 3³ = 20 × 8 × 27 = 4320</span><br>
+        <b>الناتج:</b> معامل س³ = 4320
+      </div>
+    </div>
+    <div class="example">
+      <div class="t">مثال 4: أوجد الحد الخامس في مفكوك (2س − 1)⁵</div>
+      <div class="steps">
+        الحد الخامس معناه <span class="m">ر = 4</span><br>
+        <span class="m">ح₅ = (5 ق 4) × (2س)<sup>1</sup> × (−1)⁴ = 5 × 2س × 1 = 10س</span><br>
+        <b>الناتج:</b> <span class="m">10س</span>
+      </div>
+    </div>
+
+    <h2><span class="n">5</span> جرّب بنفسك</h2>
+    <div class="try">
+      <b>1)</b> أوجد الحد الخالي من س في <span class="m">(س + 1/س)⁴</span>. &nbsp; <b>الإجابة:</b> <span class="m">4 ق 2 = 6</span><br>
+      <b>2)</b> أوجد معامل س² في <span class="m">(1 + س)⁷</span>. &nbsp; <b>الإجابة:</b> <span class="m">7 ق 2 = 21</span><br>
+      <b>3)</b> أوجد الحد المشتمل على س⁵ في <span class="m">(س + 3)⁸</span>. &nbsp; <b>الإجابة:</b> <span class="m">8 ق 3 × 3³ = 56 × 27 = 1512 س⁵</span>
+    </div>
+
+    <h2><span class="n">6</span> خلاصة الدرس</h2>
+    <div class="summary">
+      <b>خلاصة في 4 سطور</b>
+      <ul>
+        <li>اكتب الحد العام، وجمّع قوة س في أُس واحد.</li>
+        <li>ساوي أُس س بالرقم المطلوب، أو بصفر للحد الخالي من س.</li>
+        <li>حل في ر، وبعدين عوّض في الحد العام تطلع الحد أو المعامل.</li>
+        <li>أي كسر فيه س في المقام = أُس سالب، وأي معامل عددي لازم يترفع للأس.</li>
+      </ul>
+    </div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الجبر والهندسة الفراغية، الوحدة الأولى (نظرية ذات الحدين)، الدرس ١-٢.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "الحد الخالي من س في مفكوك (س + 1/س)⁴ يساوي:", "o": ["4", "6", "8", "لا يوجد"], "c": 1, "e": "قوة س = (4 − ر) − ر = 4 − 2ر. نساويها بصفر: 4 − 2ر = 0 يعني ر = 2. الحد = 4 ق 2 = 6.", "eq": "4 − 2ر = 0 ← ر = 2"}, {"q": "الحد المشتمل على س⁵ في مفكوك (س + 3)⁸ يساوي:", "o": ["1512 س⁵", "56 س⁵", "168 س⁵", "504 س⁵"], "c": 0, "e": "8 − ر = 5 يعني ر = 3. الحد = (8 ق 3) × س⁵ × 3³ = 56 × 27 = 1512 س⁵.", "eq": "56 × 27 = 1512"}, {"q": "الحد الخامس في مفكوك (2س − 1)⁵ يساوي:", "o": ["10س", "−10س", "5س", "32س"], "c": 0, "e": "الحد الخامس يعني ر = 4، فيبقى (5 ق 4)(2س)(−1)⁴ = 5 × 2س × 1 = 10س.", "eq": "5 × 2س = 10س"}, {"q": "الحد الخالي من س في مفكوك (س² − 1/س)⁹ يساوي:", "o": ["84", "−84", "126", "لا يوجد"], "c": 0, "e": "قوة س = 2(9 − ر) − ر = 18 − 3ر = 0 يعني ر = 6. الحد = (9 ق 6) × (−1)⁶ = 84 × 1 = 84.", "eq": "18 − 3ر = 0 ← ر = 6"}, {"q": "معامل س³ في مفكوك (2س + 3)⁶ يساوي:", "o": ["4320", "2160", "540", "8640"], "c": 0, "e": "6 − ر = 3 يعني ر = 3. المعامل = (6 ق 3) × 2³ × 3³ = 20 × 8 × 27 = 4320. الغلطة الشائعة إنك تنسى ترفع 2 أو 3 للأس.", "eq": "20 × 8 × 27 = 4320"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
