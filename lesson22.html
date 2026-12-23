@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>التكامل المحدد وخواصه | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">التكامل المحدد وخواصه / <b>الدرس 22</b></div>
+</header>
+<main class="container">
+  <h1>التكامل المحدد وخواصه</h1>
+  <p class="lesson-meta">التكامل وتطبيقاته · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson22.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>لما التكامل بيبقى بين حدين، الناتج بيبقى <b>رقم</b>، مش دالة، والثابت ث بيختفي. وده اسمه التكامل المحدد، ومنه بنحسب المساحات والحجوم بعد كده.</p>
+
+<div class="law">
+  <div class="law-t">النظرية الأساسية للتكامل</div>
+  <p>لو كانت د متصلة على <span class="m">[أ، ب]</span> وكانت دال(س) أي دالة أصلية للدالة د، فإن:</p>
+  <p class="law-f"><span class="m">∫<sub>أ</sub><sup>ب</sup> د(س) دس = [دال(س)]<sub>أ</sub><sup>ب</sup> = دال(ب) − دال(أ)</span></p>
+  <p>بنكامل عادي (من غير ث)، وبعدين نعوّض بالحد الأعلى ونطرح منه التعويض بالحد الأدنى.</p>
+</div>
+
+<div class="law">
+  <div class="law-t">خواص التكامل المحدد</div>
+  <ul>
+    <li><span class="m">∫<sub>أ</sub><sup>أ</sup> د(س) دس = 0</span></li>
+    <li><span class="m">∫<sub>أ</sub><sup>ب</sup> د(س) دس = − ∫<sub>ب</sub><sup>أ</sup> د(س) دس</span> (لو عكست الحدود الإشارة بتتقلب)</li>
+    <li><span class="m">∫<sub>أ</sub><sup>ب</sup> ك د(س) دس = ك ∫<sub>أ</sub><sup>ب</sup> د(س) دس</span></li>
+    <li><span class="m">∫<sub>أ</sub><sup>ب</sup> [د(س) ± هـ(س)] دس = ∫ د دس ± ∫ هـ دس</span></li>
+    <li><span class="m">∫<sub>أ</sub><sup>ب</sup> = ∫<sub>أ</sub><sup>ج</sup> + ∫<sub>ج</sub><sup>ب</sup></span> لأي ج بين أ و ب</li>
+  </ul>
+</div>
+
+<h3>مثال ١</h3>
+<p>احسب <span class="m">∫<sub>0</sub><sup>2</sup> (3س<sup>2</sup> + 2) دس</span>.</p>
+<div class="step">
+  <p>الدالة الأصلية: <span class="m">س<sup>3</sup> + 2س</span></p>
+  <p>التعويض: <span class="m">[س<sup>3</sup> + 2س]<sub>0</sub><sup>2</sup> = (8 + 4) − (0 + 0) = 12</span></p>
+  <p>النتيجة: 12</p>
+</div>
+
+<h3>مثال ٢</h3>
+<p>احسب <span class="m">∫<sub>1</sub><sup>3</sup> 2س دس</span>.</p>
+<div class="step">
+  <p>الدالة الأصلية: <span class="m">س<sup>2</sup></span></p>
+  <p><span class="m">[س<sup>2</sup>]<sub>1</sub><sup>3</sup> = 9 − 1 = 8</span></p>
+</div>
+
+<h3>مثال ٣ — دالة مثلثية</h3>
+<p>احسب <span class="m">∫<sub>0</sub><sup>π/2</sup> جتا س دس</span>.</p>
+<div class="step">
+  <p>الدالة الأصلية: <span class="m">جا س</span></p>
+  <p><span class="m">[جا س]<sub>0</sub><sup>π/2</sup> = جا (π/2) − جا 0 = 1 − 0 = 1</span></p>
+</div>
+
+<h3>مثال ٤ — اللوغاريتم</h3>
+<p>احسب <span class="m">∫<sub>1</sub><sup>هـ</sup> (1/س) دس</span>.</p>
+<div class="step">
+  <p>الدالة الأصلية: <span class="m">لو|س|</span></p>
+  <p><span class="m">[لو|س|]<sub>1</sub><sup>هـ</sup> = لو هـ − لو 1 = 1 − 0 = 1</span></p>
+</div>
+
+<div class="warn">
+  <b>خد بالك:</b> التعويض بالحد الأعلى الأول ثم الحد الأدنى، والترتيب مهم لأن فيه طرح. ولو عكست الحدود، الإشارة بتتقلب. وكمان التكامل المحدد مش بيعتمد على اسم المتغير: <span class="m">∫<sub>أ</sub><sup>ب</sup> د(س) دس = ∫<sub>أ</sub><sup>ب</sup> د(ت) دت</span>، نفس الرقم.
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>التكامل المحدد = دال(ب) − دال(أ)، والناتج رقم.</li>
+    <li>مفيش ث في التكامل المحدد، لأن الطرح بيشيله.</li>
+    <li>عكس الحدود بيقلب الإشارة، والحدين المتساويين بيدوا صفر.</li>
+    <li>التكامل بيتقسم على فترات: من أ لـ ج زائد من ج لـ ب.</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات البحتة — التكامل وتطبيقاته: التكامل المحدد.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+  <p class="designer">تم التصميم بواسطة Abdulrahman El-Fouly</p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "∫₀¹ س² دس يساوي:", "o": ["1/3", "1", "1/2", "3"], "c": 0, "e": "الدالة الأصلية س³/3، والتعويض: 1/3 − 0 = 1/3.", "eq": "[س³/3]₀¹ = 1/3"}, {"q": "∫₀^(π/2) جا س دس يساوي:", "o": ["1", "0", "−1", "π/2"], "c": 0, "e": "الدالة الأصلية −جتا س: (−جتا π/2) − (−جتا 0) = 0 + 1 = 1.", "eq": "[−جتا س]₀^(π/2) = 1"}, {"q": "∫₁² (1/س) دس يساوي:", "o": ["لو 2", "لو (1/2)", "1/2", "2"], "c": 0, "e": "الدالة الأصلية لو|س|: لو 2 − لو 1 = لو 2 − 0 = لو 2.", "eq": "[لو|س|]₁² = لو 2"}, {"q": "∫₀³ 2س دس يساوي:", "o": ["9", "6", "18", "3"], "c": 0, "e": "الدالة الأصلية س²: 9 − 0 = 9.", "eq": "[س²]₀³ = 9"}, {"q": "قيمة ∫ₐᵃ د(س) دس تساوي:", "o": ["صفر", "د(أ)", "2د(أ)", "مش معرّفة"], "c": 0, "e": "الحدين متساويين، فالتعويض بيدينا نفس القيمة مطروحة من نفسها، والناتج صفر.", "eq": "دال(أ) − دال(أ) = 0"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
