@@ -305,7 +305,7 @@ table.units td.ltr{direction:ltr;text-align:center;font-weight:700}
 
 /* صناديق القوانين: المعادلة نفسها لازم تتقرأ من الشمال لليمين */
 .law{direction:rtl}
-.law-f{direction:ltr;unicode-bidi:isolate;text-align:center;font-family:"Cambria Math","Times New Roman",serif;font-size:17px;letter-spacing:.2px;line-height:2;word-spacing:2px}
+.law-f{direction:rtl;unicode-bidi:isolate;text-align:center;font-family:"Cambria Math","Times New Roman",serif;font-size:17px;letter-spacing:.2px;line-height:2;word-spacing:2px}
 .law-s{margin-top:6px;font-size:11.5px;color:var(--muted);line-height:1.9}
 .law-s b{color:var(--brand);font-weight:700}
 
@@ -366,12 +366,15 @@ table.units td.ltr{direction:ltr;text-align:center;font-weight:700}
 .lesson-meta{font-size:12px;color:var(--muted);margin:0 0 14px}
 .meta-row{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
 .meta-row .pill{background:#e8f1f8;border-color:#d7e6f2;color:var(--brand);font-size:11px;padding:4px 10px;font-weight:700}
-.m{direction:ltr;unicode-bidi:isolate;font-family:"Cambria Math","Times New Roman",serif;font-size:15.5px;white-space:nowrap}
+.m{direction:rtl;unicode-bidi:isolate;font-family:"Cambria Math","Times New Roman",serif;font-size:15.5px;white-space:nowrap}
 .warn{background:#fff5f5;border:1px solid #f3c8c8;border-radius:14px;padding:12px 14px;margin:12px 0;font-size:13.5px;line-height:1.9}
 .warn b{color:#b3261e}
 .tip{background:#f1f8ff;border:1px solid #cfe3fb;border-radius:14px;padding:12px 14px;margin:12px 0;font-size:13.5px;line-height:1.9}
 .tip b{color:#1d4ed8}
-.mline{direction:ltr;unicode-bidi:isolate;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-family:"Cambria Math","Times New Roman",serif;font-size:15.5px;text-align:center;line-height:1.9;overflow-x:auto;margin:8px 0}
+.mline{direction:rtl;unicode-bidi:isolate;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-family:"Cambria Math","Times New Roman",serif;font-size:15.5px;text-align:center;line-height:1.9;overflow-x:auto;margin:8px 0}
 .steps .m{font-size:15px}
 .try{background:#f6fbf7;border:1px dashed #a9d6b6;border-radius:14px;padding:12px 14px;margin:12px 0;font-size:13.5px;line-height:1.9}
 .try b{color:#12844b}
+
+.law-f{direction:rtl;unicode-bidi:isolate;text-align:center}
+.m sup,.m sub{font-size:.72em}
