@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>تزايد وتناقص الدوال | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">تزايد وتناقص الدوال / <b>الدرس 17</b></div>
+</header>
+<main class="container">
+  <h1>تزايد وتناقص الدوال</h1>
+  <p class="lesson-meta">تطبيقات التفاضل · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson17.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>أول استخدام حقيقي للمشتقة في دراسة سلوك الدالة. المشتقة الأولى بتقولك الدالة بتطلع ولا بتنزل، وده اللي بنسميه <b>التزايد والتناقص</b>.</p>
+
+<div class="law">
+  <div class="law-t">القاعدة الأساسية</div>
+  <p>لو كانت الدالة ص = د(س) قابلة للاشتقاق على فترة:</p>
+  <ul>
+    <li>الدالة <b>متزايدة</b> على الفترة لو كانت <span class="m">ص′ &gt; 0</span> لكل س في الفترة.</li>
+    <li>الدالة <b>متناقصة</b> على الفترة لو كانت <span class="m">ص′ &lt; 0</span> لكل س في الفترة.</li>
+    <li>لو كانت <span class="m">ص′ = 0</span> عند نقطة، النقطة دي اسمها <b>نقطة حرجة</b>، وممكن تكون عندها قيمة عظمى أو صغرى أو نقطة انعطاف أفقية.</li>
+  </ul>
+</div>
+
+<h3>خطوات دراسة التزايد والتناقص</h3>
+<ol>
+  <li>اشتق الدالة ص′.</li>
+  <li>حل المعادلة <span class="m">ص′ = 0</span> وحدد النقاط الحرجة.</li>
+  <li>ارسم <b>جدول إشارة</b> للمشتقة: عيّن إشارة ص′ في كل فترة بين النقاط الحرجة.</li>
+  <li>استنتج: ص′ موجبة ← تزايد، ص′ سالبة ← تناقص.</li>
+</ol>
+
+<div class="warn">
+  <b>خد بالك:</b> المشتقة بتتغير إشارتها عند النقاط الحرجة غالبًا، بس مش دايمًا. في الدالة <span class="m">ص = س<sup>3</sup></span> المشتقة <span class="m">ص′ = 3س<sup>2</sup></span> بتساوي صفر عند س = 0 ومع ذلك موجبة على يمين ويسار الصفر، فالدالة متزايدة على ح كلها، والنقطة (0، 0) نقطة انعطاف أفقية مش قيمة عظمى ولا صغرى. عشان كده جدول الإشارة مش اختياري.
+</div>
+
+<h3>مثال ١</h3>
+<p>ادرس تزايد وتناقص الدالة <span class="m">ص = س<sup>2</sup> − 4س + 3</span>.</p>
+<div class="step">
+  <p>الاشتقاق: <span class="m">ص′ = 2س − 4</span></p>
+  <p>نساوي بصفر: <span class="m">2س − 4 = 0</span> ← <span class="m">س = 2</span></p>
+  <p>جدول الإشارة: عند س &lt; 2 خُد س = 0 ← <span class="m">ص′ = −4 &lt; 0</span> (تناقص). عند س &gt; 2 خُد س = 3 ← <span class="m">ص′ = 2 &gt; 0</span> (تزايد).</p>
+  <p>النتيجة: الدالة متناقصة على <span class="m">]−∞، 2[</span> ومتزايدة على <span class="m">]2، ∞[</span>، وعند س = 2 قيمة صغرى محلية <span class="m">د(2) = 4 − 8 + 3 = −1</span>.</p>
+</div>
+
+<h3>مثال ٢</h3>
+<p>ادرس تزايد وتناقص الدالة <span class="m">ص = س<sup>3</sup> − 3س</span>.</p>
+<div class="step">
+  <p><span class="m">ص′ = 3س<sup>2</sup> − 3 = 3(س − 1)(س + 1)</span></p>
+  <p>النقاط الحرجة: <span class="m">س = 1</span> و <span class="m">س = −1</span>.</p>
+  <table class="units">
+    <tr><th>الفترة</th><th>قيمة اختبار</th><th>إشارة ص′</th><th>السلوك</th></tr>
+    <tr><td><span class="m">]−∞، −1[</span></td><td><span class="m">س = −2</span></td><td>موجبة</td><td>تزايد</td></tr>
+    <tr><td><span class="m">]−1، 1[</span></td><td><span class="m">س = 0</span></td><td>سالبة</td><td>تناقص</td></tr>
+    <tr><td><span class="m">]1، ∞[</span></td><td><span class="m">س = 2</span></td><td>موجبة</td><td>تزايد</td></tr>
+  </table>
+  <p>النتيجة: تزايد على <span class="m">]−∞، −1[ ∪ ]1، ∞[</span> وتناقص على <span class="m">]−1، 1[</span>. عند س = −1 قيمة عظمى محلية <span class="m">د(−1) = −1 + 3 = 2</span>، وعند س = 1 قيمة صغرى محلية <span class="m">د(1) = 1 − 3 = −2</span>.</p>
+</div>
+
+<h3>مثال ٣</h3>
+<p>ادرس تزايد وتناقص الدالة <span class="m">ص = 2س<sup>3</sup> − 9س<sup>2</sup> + 12س</span>.</p>
+<div class="step">
+  <p><span class="m">ص′ = 6س<sup>2</sup> − 18س + 12 = 6(س<sup>2</sup> − 3س + 2) = 6(س − 1)(س − 2)</span></p>
+  <p>النقاط الحرجة: <span class="m">س = 1</span> و <span class="m">س = 2</span>.</p>
+  <p>عند س = 0 ← <span class="m">ص′ = 12 &gt; 0</span> تزايد. عند س = 1.5 ← <span class="m">ص′ = 6(0.5)(−0.5) = −1.5 &lt; 0</span> تناقص. عند س = 3 ← <span class="m">ص′ = 6(2)(1) = 12 &gt; 0</span> تزايد.</p>
+  <p>النتيجة: تزايد على <span class="m">]−∞، 1[ ∪ ]2، ∞[</span>، وتناقص على <span class="m">]1، 2[</span>. قيمة عظمى محلية <span class="m">د(1) = 2 − 9 + 12 = 5</span>، وقيمة صغرى محلية <span class="m">د(2) = 16 − 36 + 24 = 4</span>.</p>
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>ص′ &gt; 0 ← تزايد، ص′ &lt; 0 ← تناقص.</li>
+    <li>النقاط الحرجة من حل ص′ = 0.</li>
+    <li>جدول الإشارة إلزامي، لأن المشتقة ممكن متغيرش إشارتها.</li>
+    <li>تغير الإشارة من موجب لسالب ← قيمة عظمى، من سالب لموجب ← قيمة صغرى.</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات البحتة — التفاضل وتطبيقاته: تزايد وتناقص الدوال.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "الدالة ص = س² − 6س + 5 متناقصة على الفترة:", "o": ["]−∞، 3[", "]3، ∞[", "]−∞، −3[", "ح"], "c": 0, "e": "ص′ = 2س − 6 = 0 ← س = 3. عند س = 0 تكون ص′ = −6 سالبة، إذن تناقص على ]−∞، 3[ وتزايد بعدها.", "eq": "ص′ = 2س − 6"}, {"q": "الدالة ص = س³ − 3س² متزايدة على:", "o": ["]0، 2[", "]−∞، 0[ ∪ ]2، ∞[", "]−∞، 2[", "]2، ∞[ فقط"], "c": 1, "e": "ص′ = 3س² − 6س = 3س(س − 2). موجبة لما س &lt; 0 أو س &gt; 2، وسالبة بين 0 و2.", "eq": "ص′ = 3س(س − 2)"}, {"q": "الدالة ص = س³ + 3س تكون:", "o": ["متزايدة على ح", "متناقصة على ح", "متزايدة على ]0، ∞[ فقط", "ليها قيمة عظمى عند س = 0"], "c": 0, "e": "ص′ = 3س² + 3 = 3(س² + 1) &gt; 0 لكل س، فالدالة متزايدة على ح وملهاش قيم عظمى أو صغرى.", "eq": "ص′ = 3س² + 3"}, {"q": "عدد النقاط الحرجة للدالة ص = س² + 4س − 1:", "o": ["واحدة", "اتنين", "تلاتة", "مفيش"], "c": 0, "e": "ص′ = 2س + 4 = 0 ← س = −2، نقطة حرجة واحدة فقط.", "eq": "2س + 4 = 0"}, {"q": "الدالة ص = 2س³ − 9س² + 12س متناقصة على:", "o": ["]1، 2[", "]−∞، 1[", "]2، ∞[", "]−1، 1["], "c": 0, "e": "ص′ = 6(س − 1)(س − 2). سالبة بين الجذرين، إذن تناقص على ]1، 2[.", "eq": "ص′ = 6(س − 1)(س − 2)"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
