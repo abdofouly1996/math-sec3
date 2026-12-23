@@ -34,7 +34,7 @@ HEAD = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1d4ed8">
 <title>{title} | الرياضيات — الثالث الثانوي</title>
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 <header class="appbar">
@@ -49,6 +49,7 @@ FOOT = """  <p class="foot">
     <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — {ref}.<br>
     النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
   </p>
+  <p class="designer">تم التصميم بواسطة Abdulrahman El-Fouly</p>
 </main>
 <script src="player.js"></script>
 <script>window.QUIZ = {quiz};</script>
@@ -187,7 +188,7 @@ def build_index(lessons):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1d4ed8">
 <title>الرياضيات — الصف الثالث الثانوي | منهج الثانوي</title>
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 <header class="appbar">
@@ -201,6 +202,7 @@ def build_index(lessons):
 </header>
 <main class="container">
 %s
+  <p class="designer">تم التصميم بواسطة Abdulrahman El-Fouly</p>
 </main>
 </body>
 </html>
