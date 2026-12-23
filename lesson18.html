@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>القيم العظمى والصغرى المطلقة | الرياضيات — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="index.html" aria-label="رجوع">›</a>
+  <span class="ttl">الرياضيات · الثالث الثانوي</span>
+  <div class="crumbs">القيم العظمى والصغرى المطلقة / <b>الدرس 18</b></div>
+</header>
+<main class="container">
+  <h1>القيم العظمى والصغرى المطلقة</h1>
+  <p class="lesson-meta">تطبيقات التفاضل · 5 أسئلة · صوت لسه بيتجهز</p>
+  <section class="player">
+    <div class="top">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+      <div>
+        <b>الشرح الصوتي</b>
+        <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+      </div>
+    </div>
+    <div class="row">
+      <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+      <div class="pbody">
+        <div class="bars" id="bars"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+        <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+      </div>
+      <button class="speed" id="speed">1×</button>
+    </div>
+    <audio id="audio" src="audio/lesson18.mp3" preload="metadata"></audio>
+  </section>
+
+  <article>
+
+<p>الدرس اللي فات كنا بنتكلم عن القيم العظمى والصغرى <b>المحلية</b>، يعني في منطقة صغيرة حوالي النقطة. دلوقتي بنتكلم عن <b>المطلقة</b>: أكبر قيمة خدتها الدالة على الفترة كلها، وأصغر قيمة خدتها على الفترة كلها.</p>
+
+<div class="law">
+  <div class="law-t">خطوات إيجاد القيم العظمى والصغرى المطلقة على فترة مغلقة [أ، ب]</div>
+  <ol>
+    <li>اشتق الدالة ص′.</li>
+    <li>حل <span class="m">ص′ = 0</span> وخد النقاط الحرجة اللي <b>جوه</b> الفترة فقط.</li>
+    <li>احسب قيمة الدالة عند كل نقطة حرجة، وعند طرفي الفترة <span class="m">س = أ</span> و <span class="m">س = ب</span>.</li>
+    <li>أكبر ناتج هو القيمة العظمى المطلقة، وأصغر ناتج هو القيمة الصغرى المطلقة.</li>
+  </ol>
+</div>
+
+<div class="warn">
+  <b>خد بالك:</b> ممكن القيمة العظمى المطلقة تكون عند طرف الفترة، مش عند نقطة حرجة. وممكن نقطة حرجة تكون خارج الفترة، فمتستخدمهاش. وحاجة كمان: ممكن نفس القيمة العظمى تتحقق عند أكتر من نقطة، فاكتبهم كلهم.
+</div>
+
+<h3>مثال ١</h3>
+<p>أوجد القيم العظمى والصغرى المطلقة للدالة <span class="m">د(س) = س<sup>3</sup> − 3س</span> على الفترة <span class="m">[−2، 3]</span>.</p>
+<div class="step">
+  <p><span class="m">د′(س) = 3س<sup>2</sup> − 3 = 3(س − 1)(س + 1)</span> ← النقاط الحرجة <span class="m">س = 1</span> و <span class="m">س = −1</span>، والاتنين جوه الفترة.</p>
+  <table class="units">
+    <tr><th>س</th><td><span class="m">−2</span></td><td><span class="m">−1</span></td><td><span class="m">1</span></td><td><span class="m">3</span></td></tr>
+    <tr><th>د(س)</th><td><span class="m">−8 + 6 = −2</span></td><td><span class="m">−1 + 3 = 2</span></td><td><span class="m">1 − 3 = −2</span></td><td><span class="m">27 − 9 = 18</span></td></tr>
+  </table>
+  <p>القيمة العظمى المطلقة <span class="m">18</span> عند <span class="m">س = 3</span>، والقيمة الصغرى المطلقة <span class="m">−2</span> عند <span class="m">س = −2</span> و <span class="m">س = 1</span>.</p>
+</div>
+
+<h3>مثال ٢</h3>
+<p>أوجد القيم العظمى والصغرى المطلقة للدالة <span class="m">د(س) = س<sup>2</sup> − 4س + 1</span> على <span class="m">[0، 5]</span>.</p>
+<div class="step">
+  <p><span class="m">د′(س) = 2س − 4 = 0</span> ← <span class="m">س = 2</span> (جوه الفترة).</p>
+  <p><span class="m">د(0) = 1</span>، <span class="m">د(2) = 4 − 8 + 1 = −3</span>، <span class="m">د(5) = 25 − 20 + 1 = 6</span>.</p>
+  <p>العظمى المطلقة <span class="m">6</span> عند <span class="m">س = 5</span>، والصغرى المطلقة <span class="m">−3</span> عند <span class="m">س = 2</span>.</p>
+</div>
+
+<h3>مثال ٣</h3>
+<p>أوجد القيم العظمى والصغرى المطلقة للدالة <span class="m">د(س) = س<sup>3</sup> − 6س<sup>2</sup> + 9س + 1</span> على <span class="m">[0، 4]</span>.</p>
+<div class="step">
+  <p><span class="m">د′(س) = 3س<sup>2</sup> − 12س + 9 = 3(س − 1)(س − 3)</span> ← <span class="m">س = 1</span> و <span class="m">س = 3</span>، والاتنين جوه الفترة.</p>
+  <p><span class="m">د(0) = 1</span>، <span class="m">د(1) = 1 − 6 + 9 + 1 = 5</span>، <span class="m">د(3) = 27 − 54 + 27 + 1 = 1</span>، <span class="m">د(4) = 64 − 96 + 36 + 1 = 5</span>.</p>
+  <p>العظمى المطلقة <span class="m">5</span> عند <span class="m">س = 1</span> و <span class="m">س = 4</span>، والصغرى المطلقة <span class="m">1</span> عند <span class="m">س = 0</span> و <span class="m">س = 3</span>.</p>
+</div>
+
+<div class="summary">
+  <div class="summary-t">خلاصة الدرس</div>
+  <ul>
+    <li>الفترة المغلقة معناها إن الأطراف داخلة في المقارنة.</li>
+    <li>قارن قيم الدالة عند النقاط الحرجة الداخلية وعند طرفي الفترة.</li>
+    <li>أكبر قيمة ← عظمى مطلقة، أصغر قيمة ← صغرى مطلقة.</li>
+    <li>ممكن أكتر من نقطة تحقق نفس القيمة، وممكن العظمى تكون عند طرف الفترة.</li>
+  </ul>
+</div>
+
+  </article>
+
+  <section class="quiz" id="quiz">
+    <div class="quiz-head">
+      <h2>اختبر نفسك</h2>
+      <span class="cnt" id="cnt">0 من 5</span>
+    </div>
+    <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+    <div id="qlist"></div>
+    <div class="result" id="result">
+      <div class="ring" id="ring"><b id="score">0/5</b></div>
+      <h3 id="rTitle">خلصت الأسئلة</h3>
+      <p id="rText"></p>
+      <div class="actions">
+        <button class="btn primary" id="again">أعد المحاولة</button>
+        <button class="btn ghost" id="review">راجع الدرس</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="foot">
+    <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الرياضيات البحتة — التفاضل وتطبيقاته: القيم العظمى والصغرى المطلقة.<br>
+    النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+  </p>
+</main>
+<script src="player.js"></script>
+<script>window.QUIZ = [{"q": "القيمة العظمى المطلقة للدالة د(س) = س² − 4س + 1 على [0، 5] هي:", "o": ["6", "1", "−3", "25"], "c": 0, "e": "د(0) = 1، د(2) = −3، د(5) = 6. أكبر قيمة 6 عند س = 5.", "eq": "د′(س) = 2س − 4"}, {"q": "القيمة العظمى المطلقة للدالة د(س) = س³ − 3س على [−2، 3] هي:", "o": ["18", "2", "−2", "27"], "c": 0, "e": "د(−2) = −2، د(−1) = 2، د(1) = −2، د(3) = 18. العظمى 18 عند س = 3.", "eq": "د′(س) = 3س² − 3"}, {"q": "الدالة د(س) = س² على [−1، 2]، القيمة الصغرى المطلقة هي:", "o": ["0", "1", "4", "−1"], "c": 0, "e": "د(−1) = 1، د(0) = 0، د(2) = 4. أصغر قيمة 0 عند س = 0.", "eq": "د′(س) = 2س"}, {"q": "القيم العظمى والصغرى المطلقة للدالة د(س) = 2س³ − 3س² على [−1، 2] هي:", "o": ["4 و −5", "4 و −1", "0 و −5", "4 و 0"], "c": 0, "e": "النقاط الحرجة 0 و1. د(−1) = −5، د(0) = 0، د(1) = −1، د(2) = 4. العظمى 4 والصغرى −5.", "eq": "د′(س) = 6س(س − 1)"}, {"q": "لما ندور على القيم المطلقة على فترة مغلقة، لازم نختبر:", "o": ["النقاط الحرجة الداخلية وطرفي الفترة", "النقاط الحرجة الداخلية بس", "طرفي الفترة بس", "نقطة الانعطاف"], "c": 0, "e": "أكبر قيمة ممكنة على فترة مغلقة بتحصل عند نقطة حرجة داخلية أو عند طرف من أطراف الفترة، فالاتنين لازم يتجربوا.", "eq": "قارن د عند النقاط الحرجة وطرفي الفترة"}];</script>
+<script src="quiz.js"></script>
+</body>
+</html>
